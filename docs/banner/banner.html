@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Source for social-preview.jpg. Render: node docs/banner/render.mjs -->
+<style>
+@font-face{font-family:Bricolage;src:url(../../site/node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-standard-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Serif;font-style:italic;src:url(../../site/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:Mono;src:url(../../site/node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2) format('woff2');font-weight:100 800}
+*{margin:0;box-sizing:border-box}
+html,body{width:1280px;height:640px;overflow:hidden}
+body{position:relative;background:
+  radial-gradient(900px 520px at 78% 55%,#5a6bff 0%,rgba(90,107,255,0) 60%),
+  radial-gradient(700px 500px at 0% 100%,#ff9f7a55 0%,rgba(255,159,122,0) 60%),
+  linear-gradient(135deg,#1a22d8 0%,#2236ff 55%,#1626b8 100%);
+  font-family:Bricolage,sans-serif;color:#fff}
+.grain{position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.chip{position:absolute;left:72px;top:72px;font:600 17px Mono,monospace;letter-spacing:.04em;color:#1626b8;background:#ffd84d;padding:8px 14px;border-radius:999px}
+h1{position:absolute;left:66px;top:150px;font-weight:800;font-size:136px;line-height:.86;letter-spacing:-.045em;color:#ffb48f;text-shadow:0 6px 30px rgba(10,14,90,.35)}
+p{position:absolute;left:72px;top:440px;width:560px;font:italic 44px/1.05 Serif,serif;color:#fff}
+.foot{position:absolute;left:72px;bottom:58px;font:500 18px Mono,monospace;color:rgba(255,255,255,.78);letter-spacing:.02em}
+img{position:absolute;right:24px;top:150px;width:700px;filter:drop-shadow(0 30px 40px rgba(8,10,80,.45))}
+</style></head><body>
+<div class="grain"></div>
+<img src="../../site/public/assets/gen/relay.png" alt="">
+<div class="chip">YOUR YEAR IN PROMPTS</div>
+<h1>Agent<br>Wrapped</h1>
+<p>Your year with AI coding agents, wrapped.</p>
+<div class="foot">Claude Code · Codex · 100% local</div>
+</body></html>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/readme/trophy_duo.webp" width="300" alt="Clo and Dex, the two mascots, holding a trophy in a shower of confetti">
+<img src="docs/banner/social-preview.jpg" alt="Agent Wrapped banner: Dex the robot handing a baton to Clo the pearl blob">
 
 # Agent Wrapped
 
