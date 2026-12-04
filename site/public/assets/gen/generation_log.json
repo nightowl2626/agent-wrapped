@@ -1,0 +1,425 @@
+{
+ "note": "Default art pack shipped with the kit. Entries let generate_images.py recognise unchanged assets (cache). spent_usd counts only YOUR generations.",
+ "spent_usd": 0.0,
+ "default_pack_cost_usd": 0.7021,
+ "assets": {
+  "clo_sheet": {
+   "file": "assets/gen/clo_sheet.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "Character reference sheet of CLO: a small rounded pebble-shaped creature made of warm apricot-and-peach pearlescent ceramic with a soft chrome sheen, a floating eight-point starburst halo above its head, big calm oval eyes, tiny stubby arms, no legs (it hovers), unhurried and kind expression. Shown three times side by side on a transparent background: front view, three-quarter view, and a happy waving pose. Consistent proportions and materials. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "1:1",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "cdc8f6f013f262c18249ba0314cbc52428d57af6651c1efe70b5f68b15fe108e",
+   "image_sha256": "b9083bb4ac20ce7c72f4530b06d6e74466a24ab3f76ac5245b4ceaab6b59ab99",
+   "cost_usd": 0.04428,
+   "cost_estimated": false,
+   "seconds": 26.5,
+   "default_pack": true
+  },
+  "dex_sheet": {
+   "file": "assets/gen/dex_sheet.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "Character reference sheet of DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. Shown three times side by side on a transparent background: front view, three-quarter view, and an excited jumping pose. Consistent proportions and materials. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "1:1",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "972dc9832aa78465b55271cc4126c98f1d6e177eb5005a024e164f7a01406b78",
+   "image_sha256": "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc",
+   "cost_usd": 0.04425,
+   "cost_estimated": false,
+   "seconds": 28.9,
+   "default_pack": true
+  },
+  "bg_iridescent_uv": {
+   "file": "assets/gen/bg_iridescent_uv.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "Abstract full-bleed background: flowing liquid chrome ribbons and iridescent ultraviolet, lilac and silver gradients, glossy reflections, heavy film grain, large calm empty area in the middle third. Premium abstract 3D editorial background art, Y2K retrofuturism, glossy chrome and iridescent materials, soft studio lighting, subtle film grain, saturated colour. Purely abstract: no characters, no figures, no faces, no animals, no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "9:16",
+    "background": "opaque"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "901b59a1c8bb78e9e383f6bc738b30496318fca1845ed8f06cb724c447a9a5fe",
+   "image_sha256": "974434ee7de82e8f87f05aae8da0fd2f39d06de605d61169cee41d2b0281f342",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 23.0,
+   "default_pack": true
+  },
+  "obj_moon": {
+   "file": "assets/gen/obj_moon.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "A single giant glossy chrome crescent moon with lavender and cobalt reflections, tiny chrome stars and two small vintage alarm clocks orbiting it, isolated object on a transparent background. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "1:1",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "2285ea3e4c22b56eaea1475b97fe290dbb659a7c4b16af35c292eec4dd7b4a1b",
+   "image_sha256": "f392a37940c820107391371c5ccc72ac4b450db26f7a22994e6b8d4cc0caa6ab",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 19.9,
+   "default_pack": true
+  },
+  "night_duo": {
+   "file": "assets/gen/night_duo.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "CLO: a small rounded pebble-shaped creature made of warm apricot-and-peach pearlescent ceramic with a soft chrome sheen, a floating eight-point starburst halo above its head, big calm oval eyes, tiny stubby arms, no legs (it hovers), unhurried and kind expression. and DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. fast asleep curled on top of a giant chrome desk lamp that is switched off, a few floating 'z' shaped chrome ribbons (abstract shapes, not letters), moonlit cobalt light, isolated scene on a transparent background. Match the reference characters exactly. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "4:5",
+    "background": "transparent"
+   },
+   "reference_ids": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "reference_sha256": [
+    "b9083bb4ac20ce7c72f4530b06d6e74466a24ab3f76ac5245b4ceaab6b59ab99",
+    "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc"
+   ],
+   "request_hash": "71bf974fc3c01a88a5d14ebf4e89d455d81e545b063f8b631f223d8be4b2a1be",
+   "image_sha256": "f80ec2869331152ec923a411af5224773acf7e634463f76aa7b0ef9aaf167a09",
+   "cost_usd": 0.061639,
+   "cost_estimated": false,
+   "seconds": 33.1,
+   "default_pack": true
+  },
+  "dex_calm": {
+   "file": "assets/gen/dex_calm.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. sitting cross-legged meditating, serene, sunny pastel light, isolated on a transparent background. Match the reference character exactly. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "3:4",
+    "background": "transparent"
+   },
+   "reference_ids": [
+    "dex_sheet"
+   ],
+   "reference_sha256": [
+    "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc"
+   ],
+   "request_hash": "b4e66d6c2e05841a5ef9a0988aff85f3ae7c4a6305c6a71f1d3cea3b47a8bc22",
+   "image_sha256": "51d2e0ad7ff9e7c546f2141c55812f9cb1e89febd0521b62951c18e0b4735213",
+   "cost_usd": 0.049372,
+   "cost_estimated": false,
+   "seconds": 27.0,
+   "default_pack": true
+  },
+  "dex_chaos": {
+   "file": "assets/gen/dex_chaos.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. overheating and glitching, steam puffing from its antenna, little sparks, visor eyes spiralling, arms flailing, hot pink and orange rim light, isolated on a transparent background. Match the reference character exactly. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "3:4",
+    "background": "transparent"
+   },
+   "reference_ids": [
+    "dex_sheet"
+   ],
+   "reference_sha256": [
+    "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc"
+   ],
+   "request_hash": "5e25fb08a68b2c6505104c077133cb868024d867745b2f2ea81c6a30fa06760d",
+   "image_sha256": "4aee3e400c9fab203efdfadbf5371d94b5d97c54956914f6a2def4d40054d3a5",
+   "cost_usd": 0.049467,
+   "cost_estimated": false,
+   "seconds": 28.8,
+   "default_pack": true
+  },
+  "relay": {
+   "file": "assets/gen/relay.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "Relay race moment: DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. sprinting from the left and handing a glowing chrome baton to CLO: a small rounded pebble-shaped creature made of warm apricot-and-peach pearlescent ceramic with a soft chrome sheen, a floating eight-point starburst halo above its head, big calm oval eyes, tiny stubby arms, no legs (it hovers), unhurried and kind expression. who is already floating forward to the right, motion streaks, isolated on a transparent background. Match the reference characters exactly. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "16:9",
+    "background": "transparent"
+   },
+   "reference_ids": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "reference_sha256": [
+    "b9083bb4ac20ce7c72f4530b06d6e74466a24ab3f76ac5245b4ceaab6b59ab99",
+    "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc"
+   ],
+   "request_hash": "a8c3f6218110302810fedd9b98dbb3383d7b3cdd5fd4619b76b88ae5fc598f64",
+   "image_sha256": "068cd2de8101c22a05f6a311fb10d2f27ad584ed8334eeef62bd473dfe91ce61",
+   "cost_usd": 0.045324,
+   "cost_estimated": false,
+   "seconds": 28.5,
+   "default_pack": true
+  },
+  "breakup": {
+   "file": "assets/gen/breakup.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "Melodramatic soap-opera breakup: CLO: a small rounded pebble-shaped creature made of warm apricot-and-peach pearlescent ceramic with a soft chrome sheen, a floating eight-point starburst halo above its head, big calm oval eyes, tiny stubby arms, no legs (it hovers), unhurried and kind expression. and DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. standing back to back with arms crossed, sulking, a cracked glossy chrome heart floating between them, isolated on a transparent background. Match the reference characters exactly. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "16:9",
+    "background": "transparent"
+   },
+   "reference_ids": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "reference_sha256": [
+    "b9083bb4ac20ce7c72f4530b06d6e74466a24ab3f76ac5245b4ceaab6b59ab99",
+    "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc"
+   ],
+   "request_hash": "c55f84f67230c4b4dc7f0e843d458f5ab8e17ab61f385af160b6b75a641fb61f",
+   "image_sha256": "2fb49c584cfde65764b59a86c158aef6f7e7b99929f2abc66502a9cfda01791e",
+   "cost_usd": 0.045329,
+   "cost_estimated": false,
+   "seconds": 30.4,
+   "default_pack": true
+  },
+  "rescue": {
+   "file": "assets/gen/rescue.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. hopelessly tangled in a knot of colourful cables while CLO: a small rounded pebble-shaped creature made of warm apricot-and-peach pearlescent ceramic with a soft chrome sheen, a floating eight-point starburst halo above its head, big calm oval eyes, tiny stubby arms, no legs (it hovers), unhurried and kind expression. hovers above throwing it a glossy chrome lifebuoy ring, isolated on a transparent background. Match the reference characters exactly. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "4:5",
+    "background": "transparent"
+   },
+   "reference_ids": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "reference_sha256": [
+    "b9083bb4ac20ce7c72f4530b06d6e74466a24ab3f76ac5245b4ceaab6b59ab99",
+    "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc"
+   ],
+   "request_hash": "6422e1013f882f576390078340ea183d644aafce4e4cc819acbb6b00f5831fd6",
+   "image_sha256": "813d790cd48b089bf5a4c0e37289dd2895ffef2205158dc96f755e84ed9d9580",
+   "cost_usd": 0.061549,
+   "cost_estimated": false,
+   "seconds": 38.1,
+   "default_pack": true
+  },
+  "obj_bubbles": {
+   "file": "assets/gen/obj_bubbles.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "Three empty inflatable glossy speech bubbles in hot pink, chrome silver and electric blue, puffy like balloons, slightly overlapping, completely blank with no text, isolated on a transparent background. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "1:1",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "35e377ecaaec52145e55d4d27b818d5fcd339865fb0495cdf74b020ae2e54121",
+   "image_sha256": "6a349b6a840a04516ec1eaeedcc5cde7e62ef3714ed6af5ea6711bee9cf96569",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 24.2,
+   "default_pack": true
+  },
+  "obj_swearjar": {
+   "file": "assets/gen/obj_swearjar.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "A glass swear jar with a cork lid, half full of glossy chrome and gold coins, a few coins mid-air dropping in, isolated on a transparent background, no labels. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "3:4",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "3f525c9719f1a03812b10a298a961c9446dd96173edeba88fa4659ee7f36dbd4",
+   "image_sha256": "ce117aeddecd52f5126dd09cdbe87940b45d7a1bf8c643b48c49383e474bc132",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 22.9,
+   "default_pack": true
+  },
+  "bg_punk": {
+   "file": "assets/gen/bg_punk.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "Abstract punk zine collage background: torn cherry-red and cream paper, xerox halftone noise, ripped tape, glitch scan lines, scribbled shapes, no letters or words, large empty torn-paper area in the centre. Premium abstract 3D editorial background art, Y2K retrofuturism, glossy chrome and iridescent materials, soft studio lighting, subtle film grain, saturated colour. Purely abstract: no characters, no figures, no faces, no animals, no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "9:16",
+    "background": "opaque"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "a15cedcf136c3404e295ea1e26cafbd6f0b2150da832c4a423951855d6c41508",
+   "image_sha256": "6f80f885833e4493b408ed35bdc311abb864e6d0228a45139e7fb4bd52fb87fa",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 19.4,
+   "default_pack": true
+  },
+  "obj_planets": {
+   "file": "assets/gen/obj_planets.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "Five glossy toy-like planets of very different sizes floating in a loose cluster, materials: yellow chrome, plum pearl, cobalt glass, peach ceramic, acid green jelly, one with a ring, isolated on a transparent background. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "1:1",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "20c7d8d260e50a7377b85139b628f5d0def45be4129f02669e28b190c99957c4",
+   "image_sha256": "b72072bbde4825b3c7ff7dfd08c93a37e2946ddcfa8fe24ee6af9a733f15af13",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 18.3,
+   "default_pack": true
+  },
+  "obj_maze": {
+   "file": "assets/gen/obj_maze.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "A shiny chrome pipe that starts perfectly straight on the left and then explodes into an absurdly tangled knot of loops, branches and dead ends on the right, isolated on a transparent background. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "1:1",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "e1b03c1a6c2fbc8f46bbe6d74f97bca1c1771378865882899d22a5dfc9d0ba63",
+   "image_sha256": "3536e30352bc24125743c1d45593132403e22e6a731ed14a3030afe01683527d",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 15.5,
+   "default_pack": true
+  },
+  "obj_tombstones": {
+   "file": "assets/gen/obj_tombstones.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "A row of tiny cute pastel tombstones made of glossy candy-coloured plastic, small flowers and one zombie hand of chrome poking out of the ground, blank stones with no writing, isolated on a transparent background. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "16:9",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "2c1a80b8aa1eeb3dbb1a1d220c0b7e42c3865dd113ce21bae2fde44db47f292a",
+   "image_sha256": "514e4d4af6191c72939965a9a8a46d26ff1b42ddf66de48663b3cc92cdbcfd26",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 21.7,
+   "default_pack": true
+  },
+  "trophy_duo": {
+   "file": "assets/gen/trophy_duo.png",
+   "model": "openai/gpt-image-2.6-sunburst",
+   "prompt": "CLO: a small rounded pebble-shaped creature made of warm apricot-and-peach pearlescent ceramic with a soft chrome sheen, a floating eight-point starburst halo above its head, big calm oval eyes, tiny stubby arms, no legs (it hovers), unhurried and kind expression. and DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture. proudly holding up one giant glossy chrome trophy together, confetti, isolated on a transparent background, blank trophy with no engraving. Match the reference characters exactly. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "quality": "medium",
+    "output_format": "png",
+    "aspect_ratio": "1:1",
+    "background": "transparent"
+   },
+   "reference_ids": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "reference_sha256": [
+    "b9083bb4ac20ce7c72f4530b06d6e74466a24ab3f76ac5245b4ceaab6b59ab99",
+    "1da1e77f2ffb743a8d46f359c3032493b71d27d813fb6721fc98fa97f01c40cc"
+   ],
+   "request_hash": "63d94d85fccd7d17c947f939b9cd9378b87dc57ad71d07ffe629d210151cf7aa",
+   "image_sha256": "fa3e9861e8b0e4b665d399c2de044a2e41bd15297d71b63146b96bbb07066973",
+   "cost_usd": 0.061034,
+   "cost_estimated": false,
+   "seconds": 32.0,
+   "default_pack": true
+  },
+  "card_owl": {
+   "file": "assets/gen/card_owl.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "A collectible chrome owl figurine with holographic iridescent feathers wearing chunky headphones, perched on a crescent moon, holding a tiny glowing terminal screen with abstract shapes, isolated on a transparent background. Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "3:4",
+    "background": "transparent"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "a3437af936351ca4352da74374a8debaaf904139614e51182fb107a2742eee37",
+   "image_sha256": "475b79e8e793b1cf4ad04748702a14a8a9bfb411c73c4e5f5527b5516f4423c0",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 31.0,
+   "default_pack": true
+  },
+  "bg_peach_cobalt": {
+   "file": "assets/gen/bg_peach_cobalt.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "Abstract full-bleed background split diagonally between warm peach liquid gloss and deep cobalt liquid gloss, the two colours swirling where they meet, soft grain, empty space for overlays. Premium abstract 3D editorial background art, Y2K retrofuturism, glossy chrome and iridescent materials, soft studio lighting, subtle film grain, saturated colour. Purely abstract: no characters, no figures, no faces, no animals, no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "9:16",
+    "background": "opaque"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "0f88e91b0d0f487fd4e887f62af313f9d8deda1d8f7bcdddc36071172c0d7866",
+   "image_sha256": "50ee3de994b9c6835c5ece43440e69e50902dbebd0f24f7b9dec9ac4fde2d9c3",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 22.0,
+   "default_pack": true
+  },
+  "bg_acid": {
+   "file": "assets/gen/bg_acid.png",
+   "model": "bytedance-seed/seedream-5-5",
+   "prompt": "Abstract full-bleed background: an endless glossy black chrome grid floor receding to the horizon with acid green light reflections and wireframe hills, retro-futuristic, empty sky for overlays. Premium abstract 3D editorial background art, Y2K retrofuturism, glossy chrome and iridescent materials, soft studio lighting, subtle film grain, saturated colour. Purely abstract: no characters, no figures, no faces, no animals, no text, letters, numbers, logos or watermarks.",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png",
+    "aspect_ratio": "9:16",
+    "background": "opaque"
+   },
+   "reference_ids": [],
+   "reference_sha256": [],
+   "request_hash": "32b8461110f56545c9432fb2a309388d67ba00a1b979d1f0fc8cdeb14434e937",
+   "image_sha256": "7ec73a2d545e1189e020b3ac7bf14df59ece3d529ef3eeb540cb53c213f9526f",
+   "cost_usd": 0.02,
+   "cost_estimated": false,
+   "seconds": 20.5,
+   "default_pack": true
+  }
+ }
+}

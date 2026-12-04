@@ -1,0 +1,5 @@
+tsconfig.tsbuildinfo
+src/data/*.json
+dist/
+node_modules/
+docs/screens/

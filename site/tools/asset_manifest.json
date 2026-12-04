@@ -1,0 +1,305 @@
+{
+ "campaign": "Agent Wrapped: default art pack",
+ "rules": [
+  "No text, letters, numbers, logos or UI in any image (all typography is HTML).",
+  "No real people, no private project names, no conversation content; abstract visual concepts only.",
+  "Leave negative space where the slide puts type; isolated objects use transparent backgrounds."
+ ],
+ "style_core": "Playful premium 3D editorial illustration, Y2K retrofuturism, glossy chrome and iridescent pearl materials, soft studio lighting, subtle film grain, saturated colour, clean silhouette, collectible designer-toy quality. Absolutely no text, letters, numbers, logos or watermarks.",
+ "style_scene": "Premium abstract 3D editorial background art, Y2K retrofuturism, glossy chrome and iridescent materials, soft studio lighting, subtle film grain, saturated colour. Purely abstract: no characters, no figures, no faces, no animals, no text, letters, numbers, logos or watermarks.",
+ "characters": {
+  "clo": "CLO: a small rounded pebble-shaped creature made of warm apricot-and-peach pearlescent ceramic with a soft chrome sheen, a floating eight-point starburst halo above its head, big calm oval eyes, tiny stubby arms, no legs (it hovers), unhurried and kind expression.",
+  "dex": "DEX: a tall narrow rectangular creature like a vintage computer terminal made of cobalt-blue anodised chrome with rounded corners, a dark visor screen face showing two bright acid-green pixel eyes, springy chrome antenna with a ball tip, long thin limbs, hyperactive and eager posture."
+ },
+ "models": {
+  "character": {
+   "model": "openai/gpt-image-2.6-sunburst",
+   "params": {
+    "quality": "medium",
+    "output_format": "png"
+   }
+  },
+  "scene": {
+   "model": "bytedance-seed/seedream-5-5",
+   "params": {
+    "resolution": "1K",
+    "output_format": "png"
+   }
+  }
+ },
+ "assets": [
+  {
+   "id": "clo_sheet",
+   "phase": "concept",
+   "kind": "character",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "purpose": "Character reference sheet for CLO, reused as reference for every CLO image.",
+   "prompt": "Character reference sheet of {clo} Shown three times side by side on a transparent background: front view, three-quarter view, and a happy waving pose. Consistent proportions and materials. {style}",
+   "layouts": [
+    "cover",
+    "colleagues",
+    "story"
+   ]
+  },
+  {
+   "id": "dex_sheet",
+   "phase": "concept",
+   "kind": "character",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "purpose": "Character reference sheet for DEX.",
+   "prompt": "Character reference sheet of {dex} Shown three times side by side on a transparent background: front view, three-quarter view, and an excited jumping pose. Consistent proportions and materials. {style}",
+   "layouts": [
+    "cover",
+    "colleagues"
+   ]
+  },
+  {
+   "id": "bg_iridescent_uv",
+   "phase": "concept",
+   "kind": "background",
+   "aspect_ratio": "9:16",
+   "background": "opaque",
+   "purpose": "Cover and summary background: chrome + ultraviolet liquid gradient, empty centre for the title.",
+   "prompt": "Abstract full-bleed background: flowing liquid chrome ribbons and iridescent ultraviolet, lilac and silver gradients, glossy reflections, heavy film grain, large calm empty area in the middle third. {style_scene}",
+   "layouts": [
+    "cover",
+    "summary"
+   ]
+  },
+  {
+   "id": "obj_moon",
+   "phase": "concept",
+   "kind": "object",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "purpose": "Giant chrome crescent moon for the night-owl slide.",
+   "prompt": "A single giant glossy chrome crescent moon with lavender and cobalt reflections, tiny chrome stars and two small vintage alarm clocks orbiting it, isolated object on a transparent background. {style}",
+   "layouts": [
+    "moon"
+   ]
+  },
+  {
+   "id": "night_duo",
+   "phase": "batch",
+   "kind": "scene_characters",
+   "refs": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "aspect_ratio": "4:5",
+   "background": "transparent",
+   "purpose": "Both mascots asleep on a switched-off desk lamp (quiet hours / outro).",
+   "prompt": "{clo} and {dex} fast asleep curled on top of a giant chrome desk lamp that is switched off, a few floating 'z' shaped chrome ribbons (abstract shapes, not letters), moonlit cobalt light, isolated scene on a transparent background. Match the reference characters exactly. {style}",
+   "layouts": [
+    "clock",
+    "outro"
+   ]
+  },
+  {
+   "id": "dex_calm",
+   "phase": "batch",
+   "kind": "pose",
+   "refs": [
+    "dex_sheet"
+   ],
+   "aspect_ratio": "3:4",
+   "background": "transparent",
+   "purpose": "Calm daytime Dex for the two-moods split.",
+   "prompt": "{dex} sitting cross-legged meditating, serene, sunny pastel light, isolated on a transparent background. Match the reference character exactly. {style}",
+   "layouts": [
+    "split-mood"
+   ]
+  },
+  {
+   "id": "dex_chaos",
+   "phase": "batch",
+   "kind": "pose",
+   "refs": [
+    "dex_sheet"
+   ],
+   "aspect_ratio": "3:4",
+   "background": "transparent",
+   "purpose": "Overheating, glitching Dex: chaotic late-night mood, meltdown collage.",
+   "prompt": "{dex} overheating and glitching, steam puffing from its antenna, little sparks, visor eyes spiralling, arms flailing, hot pink and orange rim light, isolated on a transparent background. Match the reference character exactly. {style}",
+   "layouts": [
+    "split-mood",
+    "glitch-collage"
+   ]
+  },
+  {
+   "id": "relay",
+   "phase": "batch",
+   "kind": "scene_characters",
+   "refs": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "purpose": "Relay race: DEX hands a glowing chrome baton to CLO.",
+   "prompt": "Relay race moment: {dex} sprinting from the left and handing a glowing chrome baton to {clo} who is already floating forward to the right, motion streaks, isolated on a transparent background. Match the reference characters exactly. {style}",
+   "layouts": [
+    "relay"
+   ]
+  },
+  {
+   "id": "breakup",
+   "phase": "batch",
+   "kind": "scene_characters",
+   "refs": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "purpose": "Dramatic soap-opera breakup: back to back, arms crossed, a cracked chrome heart between them.",
+   "prompt": "Melodramatic soap-opera breakup: {clo} and {dex} standing back to back with arms crossed, sulking, a cracked glossy chrome heart floating between them, isolated on a transparent background. Match the reference characters exactly. {style}",
+   "layouts": [
+    "breakup"
+   ]
+  },
+  {
+   "id": "rescue",
+   "phase": "batch",
+   "kind": "scene_characters",
+   "refs": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "aspect_ratio": "4:5",
+   "background": "transparent",
+   "purpose": "CLO throws a chrome lifebuoy to DEX tangled in cables.",
+   "prompt": "{dex} hopelessly tangled in a knot of colourful cables while {clo} hovers above throwing it a glossy chrome lifebuoy ring, isolated on a transparent background. Match the reference characters exactly. {style}",
+   "layouts": [
+    "quote-stack"
+   ]
+  },
+  {
+   "id": "obj_bubbles",
+   "phase": "batch",
+   "kind": "object",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "purpose": "Inflatable chrome speech bubbles (empty, text added in HTML).",
+   "prompt": "Three empty inflatable glossy speech bubbles in hot pink, chrome silver and electric blue, puffy like balloons, slightly overlapping, completely blank with no text, isolated on a transparent background. {style}",
+   "layouts": [
+    "bubbles"
+   ]
+  },
+  {
+   "id": "obj_swearjar",
+   "phase": "batch",
+   "kind": "object",
+   "aspect_ratio": "3:4",
+   "background": "transparent",
+   "purpose": "Swear jar filled with chrome coins.",
+   "prompt": "A glass swear jar with a cork lid, half full of glossy chrome and gold coins, a few coins mid-air dropping in, isolated on a transparent background, no labels. {style}",
+   "layouts": [
+    "swear-jar"
+   ]
+  },
+  {
+   "id": "bg_punk",
+   "phase": "batch",
+   "kind": "background",
+   "aspect_ratio": "9:16",
+   "background": "opaque",
+   "purpose": "Punk xerox collage texture for the glitch-collage (meltdown) slide.",
+   "prompt": "Abstract punk zine collage background: torn cherry-red and cream paper, xerox halftone noise, ripped tape, glitch scan lines, scribbled shapes, no letters or words, large empty torn-paper area in the centre. {style_scene}",
+   "layouts": [
+    "glitch-collage"
+   ]
+  },
+  {
+   "id": "obj_planets",
+   "phase": "batch",
+   "kind": "object",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "purpose": "Set of five chrome/iridescent planets of different sizes for the project system.",
+   "prompt": "Five glossy toy-like planets of very different sizes floating in a loose cluster, materials: yellow chrome, plum pearl, cobalt glass, peach ceramic, acid green jelly, one with a ring, isolated on a transparent background. {style}",
+   "layouts": [
+    "planets"
+   ]
+  },
+  {
+   "id": "obj_maze",
+   "phase": "batch",
+   "kind": "object",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "purpose": "Straight chrome pipe that turns into an absurd tangled knot (scope creep).",
+   "prompt": "A shiny chrome pipe that starts perfectly straight on the left and then explodes into an absurdly tangled knot of loops, branches and dead ends on the right, isolated on a transparent background. {style}",
+   "layouts": [
+    "maze"
+   ]
+  },
+  {
+   "id": "obj_tombstones",
+   "phase": "batch",
+   "kind": "object",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "purpose": "Row of tiny cute pastel tombstones with sprouting flowers (short-lived projects).",
+   "prompt": "A row of tiny cute pastel tombstones made of glossy candy-coloured plastic, small flowers and one zombie hand of chrome poking out of the ground, blank stones with no writing, isolated on a transparent background. {style}",
+   "layouts": [
+    "graveyard"
+   ]
+  },
+  {
+   "id": "trophy_duo",
+   "phase": "batch",
+   "kind": "scene_characters",
+   "refs": [
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "purpose": "Both mascots holding up a giant chrome trophy.",
+   "prompt": "{clo} and {dex} proudly holding up one giant glossy chrome trophy together, confetti, isolated on a transparent background, blank trophy with no engraving. Match the reference characters exactly. {style}",
+   "layouts": [
+    "awards"
+   ]
+  },
+  {
+   "id": "card_owl",
+   "phase": "batch",
+   "kind": "object",
+   "aspect_ratio": "3:4",
+   "background": "transparent",
+   "purpose": "Holographic collectible emblem for the archetype card: a chrome owl wearing headphones holding a tiny glowing terminal.",
+   "prompt": "A collectible chrome owl figurine with holographic iridescent feathers wearing chunky headphones, perched on a crescent moon, holding a tiny glowing terminal screen with abstract shapes, isolated on a transparent background. {style}",
+   "layouts": [
+    "trading-card",
+    "summary"
+   ]
+  },
+  {
+   "id": "bg_peach_cobalt",
+   "phase": "batch",
+   "kind": "background",
+   "aspect_ratio": "9:16",
+   "background": "opaque",
+   "purpose": "Peach and cobalt liquid split background for the colleagues chapter.",
+   "prompt": "Abstract full-bleed background split diagonally between warm peach liquid gloss and deep cobalt liquid gloss, the two colours swirling where they meet, soft grain, empty space for overlays. {style_scene}",
+   "layouts": [
+    "colleagues"
+   ]
+  },
+  {
+   "id": "bg_acid",
+   "phase": "batch",
+   "kind": "background",
+   "aspect_ratio": "9:16",
+   "background": "opaque",
+   "purpose": "Acid green and black chrome terminal landscape for the evolution chapter.",
+   "prompt": "Abstract full-bleed background: an endless glossy black chrome grid floor receding to the horizon with acid green light reflections and wireframe hills, retro-futuristic, empty sky for overlays. {style_scene}",
+   "layouts": [
+    "shrinking-type"
+   ]
+  }
+ ]
+}

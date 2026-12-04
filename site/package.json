@@ -1,0 +1,36 @@
+{
+  "name": "agent-wrapped-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "ensure-data": "node tools/ensure-data.mjs",
+    "demo": "node tools/ensure-data.mjs --demo",
+    "dev": "node tools/ensure-data.mjs && vite",
+    "build": "node tools/ensure-data.mjs && tsc -b && vite build",
+    "preview": "vite preview",
+    "archive": "python -I tools/build_archive.py",
+    "validate": "python -I tools/validate_slides.py",
+    "validate:demo": "python -I tools/validate_slides.py --demo demo-data/slides.json",
+    "qa:shots": "node ../qa/screenshots.mjs",
+    "qa:export": "node ../qa/test_export.mjs",
+    "qa:bundle": "python -I ../qa/check_bundle.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.1.0",
+    "@fontsource-variable/jetbrains-mono": "^5.1.0",
+    "@fontsource/instrument-serif": "^5.1.0",
+    "html-to-image": "^1.11.11",
+    "motion": "^11.15.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.49.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}

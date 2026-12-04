@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agent-wrapped/slides.schema.json",
+  "title": "Agent Wrapped slides.json",
+  "description": "Slide manifest rendered by site/src. Copy and numbers live here; layouts only arrange them. Per-layout `stat` payloads are documented in LAYOUTS.md.",
+  "type": "object",
+  "required": ["meta", "chapters", "slides"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "meta": {
+      "type": "object",
+      "description": "Campaign-level copy and settings.",
+      "required": ["campaign"],
+      "additionalProperties": false,
+      "properties": {
+        "campaign": { "type": "string", "minLength": 1, "description": "Campaign name, ideally the user's own signature phrase (e.g. their most-typed message). Shown on cover and summary." },
+        "title": { "type": "string", "description": "Subtitle, e.g. \"Agent Wrapped 2026\"." },
+        "year": { "type": ["integer", "string"] },
+        "timezone": { "type": "string", "description": "IANA timezone all local times use (shown in 'How we counted')." },
+        "demo": { "type": "boolean", "description": "true only for the fictional demo data: shows a 'Demo data' badge." },
+        "archetype": { "type": "string", "description": "Archetype / trading-card name, also printed on the summary card." },
+        "title_lines": { "type": "array", "items": { "type": "string" }, "maxItems": 3, "description": "Optional manual line split of the campaign name for the cover/summary." },
+        "methodology_note": { "type": "string", "description": "One sentence shown under every 'How we counted' panel." },
+        "export_prefix": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "File-name prefix for exported PNGs (default: slug of campaign)." },
+        "locale": { "type": "string", "description": "BCP-47 locale for number/date formatting (default en-US)." },
+        "labels": { "type": "object", "additionalProperties": { "type": "string" }, "description": "Overrides for generic UI microcopy (see LAYOUTS.md: labels)." }
+      }
+    },
+    "campaign": { "type": "string", "description": "Legacy: campaign name; use meta.campaign." },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "additionalProperties": false,
+        "properties": { "id": { "type": "string", "pattern": "^[a-z0-9_-]+$" }, "title": { "type": "string" } }
+      }
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/slide" }
+    }
+  },
+  "$defs": {
+    "quote": {
+      "type": "object",
+      "required": ["text", "quote_id"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "description": "Verbatim: must be an exact substring of one of the user's own messages." },
+        "when": { "type": "string", "description": "Local time, \"YYYY-MM-DD HH:MM\"." },
+        "platform": { "enum": ["claude_code", "codex"] },
+        "project": { "type": ["string", "null"], "description": "Project name; hidden on public cards unless approved." },
+        "quote_id": { "type": "string", "description": "Stable id from memorable_quotes.json (e.g. Q012). Never a session/message evidence id." },
+        "private": { "type": "boolean", "default": true, "description": "Hidden on public exports unless approved in the archive." },
+        "excerpt": { "type": "boolean", "description": "true when text is a sentence-bounded excerpt of a longer message." }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["finding", "method", "kind"],
+      "additionalProperties": false,
+      "properties": {
+        "finding": { "type": "string", "description": "id of a finding in analysis/findings.json." },
+        "method": { "type": "string" },
+        "kind": { "enum": ["measured", "estimate", "semantic", "editorial"] },
+        "n": { "type": ["number", "null"], "description": "Sample size." },
+        "limitations": { "type": ["string", "null"] }
+      }
+    },
+    "slide": {
+      "type": "object",
+      "required": ["id", "chapter", "layout", "palette", "headline", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+        "chapter": { "type": "string", "description": "A chapters[].id." },
+        "purpose": { "type": "string", "description": "Why this slide exists (for editors; not rendered)." },
+        "layout": {
+          "enum": ["cover", "counter-wall", "ratio", "moon", "clock", "versus-bars", "calendar", "spike", "split-mood", "colleagues", "job-split",
+            "relay", "breakup", "quote-stack", "bubbles", "ledger", "swear-jar", "meters", "glitch-collage", "quote-poster", "story", "planets",
+            "ranked", "graveyard", "resurrection", "maze", "terminal", "marathon", "shrinking-type", "trend-duo", "pie-plan", "awards",
+            "trading-card", "summary", "outro"]
+        },
+        "palette": {
+          "enum": ["chrome-uv", "midnight", "lavender-cobalt", "cream-cherry", "cherry-cream", "hotpink-orange", "yellow-plum", "peach-cobalt",
+            "cobalt-peach", "acid-black", "day-night", "holo"]
+        },
+        "gradient": { "type": ["string", "null"], "enum": ["liquid-uv", "sunset", "holo", "night-sky", "peach-cobalt-split", null], "description": "Optional background gradient override." },
+        "typography": { "type": ["string", "null"], "enum": ["serif", "mono", "wide", "condensed", null], "description": "Optional headline type variant." },
+        "headline": { "type": "string", "description": "May contain {value} to render stat.value as an animated highlighted number." },
+        "support": { "type": ["string", "null"], "description": "Body copy. May contain {project} (privacy-aware stat.project)." },
+        "stat": { "type": ["object", "null"], "description": "Layout payload (numbers, series, labels). Shapes per layout in LAYOUTS.md." },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "assets": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9_-]+$" }, "description": "Art used (public/assets/gen/<id>.png), for validation and docs." },
+        "art": { "type": "object", "additionalProperties": { "type": ["string", "null"] }, "description": "Optional per-slot art overrides {slot: assetId|null} (slots in LAYOUTS.md)." },
+        "viz": { "type": ["object", "null"], "description": "Descriptor of the chart, e.g. {\"type\": \"radial-24h\", \"data\": \"stat.hourly\"}." },
+        "motion": { "type": "string" },
+        "duration": { "type": "number", "minimum": 2, "maximum": 30, "description": "Autoplay seconds." },
+        "mobile": { "type": "string" },
+        "shareable": { "type": "boolean", "description": "false = personal slide; the exporter warns before sharing." },
+        "caveat": { "type": ["string", "null"], "description": "Plain-language caveat shown in 'How we counted'." },
+        "quotes": { "type": "array", "items": { "$ref": "#/$defs/quote" } },
+        "story": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "title": { "type": "string" },
+            "platform": { "enum": ["claude_code", "codex"] },
+            "beats": { "type": "array", "items": { "type": "object", "properties": { "time": { "type": "string" }, "event": { "type": "string" } } } },
+            "quotes": { "type": "array", "items": { "type": "object", "required": ["text"], "properties": { "text": { "type": "string" }, "quote_id": { "type": "string" }, "why": { "type": "string" } } } },
+            "outcome": { "type": ["string", "null"] }
+          }
+        }
+      }
+    }
+  }
+}

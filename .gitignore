@@ -1,0 +1,15 @@
+# your personal data never leaves workspace/ — keep it out of git
+workspace/
+wrapped.config.json
+.env
+.env.*
+node_modules/
+dist/
+__pycache__/
+*.pyc
+site/src/data/*.json
+site/docs/screens/
+qa/screens/
+
+# build caches
+*.tsbuildinfo

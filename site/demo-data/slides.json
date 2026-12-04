@@ -1,0 +1,3257 @@
+{
+ "meta": {
+  "campaign": "Ship it, please",
+  "title": "Agent Wrapped 2026",
+  "year": 2026,
+  "timezone": "UTC",
+  "demo": true,
+  "archetype": "The Weekend Refactorer",
+  "methodology_note": "Demo data: every number, project and quote here is invented.",
+  "export_prefix": "demo-wrapped",
+  "locale": "en-US"
+ },
+ "chapters": [
+  {
+   "id": "intro",
+   "title": "A year in prompts"
+  },
+  {
+   "id": "rhythm",
+   "title": "When you code"
+  },
+  {
+   "id": "colleagues",
+   "title": "The colleagues"
+  },
+  {
+   "id": "drama",
+   "title": "The drama"
+  },
+  {
+   "id": "multiverse",
+   "title": "What you built"
+  },
+  {
+   "id": "evolution",
+   "title": "How you changed"
+  },
+  {
+   "id": "finale",
+   "title": "The finale"
+  }
+ ],
+ "slides": [
+  {
+   "id": "s01",
+   "chapter": "intro",
+   "purpose": "Demo of the cover layout.",
+   "layout": "cover",
+   "palette": "chrome-uv",
+   "headline": "Ship it, please.",
+   "support": "A fictional developer's year with Claude Code and Codex. This is demo data.",
+   "stat": {
+    "value": 318,
+    "label": "times they typed “ship it”",
+    "stamp_word": "ship"
+   },
+   "sources": [
+    {
+     "finding": "most_repeated_messages",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "bg_iridescent_uv",
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 6,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s02",
+   "chapter": "intro",
+   "purpose": "Demo of the counter-wall layout.",
+   "layout": "counter-wall",
+   "palette": "cream-cherry",
+   "headline": "You and two agents, one year.",
+   "support": "Every number on this demo slide is made up.",
+   "stat": {
+    "items": [
+     {
+      "value": 6946,
+      "label": "prompts written"
+     },
+     {
+      "value": 1284,
+      "label": "sessions"
+     },
+     {
+      "value": 18,
+      "label": "projects"
+     },
+     {
+      "value": 282,
+      "label": "active days"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "total_human_prompts",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    },
+    {
+     "finding": "total_sessions",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    },
+    {
+     "finding": "total_projects",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    },
+    {
+     "finding": "active_days",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s03",
+   "chapter": "intro",
+   "purpose": "Demo of the ratio layout.",
+   "layout": "ratio",
+   "palette": "acid-black",
+   "headline": "For every prompt, {value} things happened.",
+   "support": "Sentences turned into edits, searches and test runs.",
+   "stat": {
+    "value": 6.4,
+    "a": 6946,
+    "a_label": "prompts",
+    "b": 44454,
+    "b_label": "tool calls"
+   },
+   "sources": [
+    {
+     "finding": "total_tool_calls",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Demo caveat: tool calls are only partially recorded for one agent.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s04",
+   "chapter": "rhythm",
+   "purpose": "Demo of the moon layout.",
+   "layout": "moon",
+   "palette": "midnight",
+   "headline": "The moon knows you.",
+   "support": "Prompts sent between midnight and 4 am: 6.8% of the year.",
+   "stat": {
+    "value": 470,
+    "label": "after-midnight prompts",
+    "share": 6.8
+   },
+   "sources": [
+    {
+     "finding": "late_night_share",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "obj_moon"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s05",
+   "chapter": "rhythm",
+   "purpose": "Demo of the clock layout.",
+   "layout": "clock",
+   "palette": "midnight",
+   "headline": "From 4 to 7 am: silence.",
+   "support": "The agents have never seen this developer's sunrise.",
+   "stat": {
+    "value": 0,
+    "label": "prompts between 04:00 and 07:00",
+    "hourly": [
+     210,
+     150,
+     80,
+     30,
+     0,
+     0,
+     0,
+     5,
+     60,
+     240,
+     380,
+     420,
+     300,
+     350,
+     410,
+     460,
+     430,
+     380,
+     300,
+     260,
+     280,
+     330,
+     360,
+     290
+    ],
+    "night": [
+     0,
+     4
+    ],
+    "quiet": [
+     4,
+     7
+    ]
+   },
+   "sources": [
+    {
+     "finding": "night_owl_profile",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "night_duo"
+   ],
+   "viz": {
+    "type": "radial-24h",
+    "data": "stat.hourly"
+   },
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s06",
+   "chapter": "rhythm",
+   "purpose": "Demo of the versus-bars layout.",
+   "layout": "versus-bars",
+   "palette": "lavender-cobalt",
+   "headline": "Midnight beats breakfast.",
+   "support": "210 prompts in the midnight hour, 60 at 8 am.",
+   "stat": {
+    "a": 210,
+    "a_label": "00:00–00:59",
+    "a_icon": "🌙",
+    "b": 60,
+    "b_label": "08:00–08:59",
+    "b_icon": "☕"
+   },
+   "sources": [
+    {
+     "finding": "night_owl_profile",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s07",
+   "chapter": "rhythm",
+   "purpose": "Demo of the calendar layout.",
+   "layout": "calendar",
+   "palette": "yellow-plum",
+   "headline": "47 days. No days off.",
+   "support": "From early June to mid July, an agent heard from them every single day.",
+   "stat": {
+    "value": 47,
+    "label": "day streak",
+    "start": "2026-05-31",
+    "end": "2026-07-16",
+    "daily": [
+     {
+      "d": "2026-01-01",
+      "n": 24
+     },
+     {
+      "d": "2026-01-02",
+      "n": 0
+     },
+     {
+      "d": "2026-01-03",
+      "n": 36
+     },
+     {
+      "d": "2026-01-04",
+      "n": 35
+     },
+     {
+      "d": "2026-01-05",
+      "n": 0
+     },
+     {
+      "d": "2026-01-06",
+      "n": 23
+     },
+     {
+      "d": "2026-01-07",
+      "n": 0
+     },
+     {
+      "d": "2026-01-08",
+      "n": 0
+     },
+     {
+      "d": "2026-01-09",
+      "n": 22
+     },
+     {
+      "d": "2026-01-10",
+      "n": 25
+     },
+     {
+      "d": "2026-01-11",
+      "n": 39
+     },
+     {
+      "d": "2026-01-12",
+      "n": 18
+     },
+     {
+      "d": "2026-01-13",
+      "n": 37
+     },
+     {
+      "d": "2026-01-14",
+      "n": 27
+     },
+     {
+      "d": "2026-01-15",
+      "n": 0
+     },
+     {
+      "d": "2026-01-16",
+      "n": 0
+     },
+     {
+      "d": "2026-01-17",
+      "n": 33
+     },
+     {
+      "d": "2026-01-18",
+      "n": 27
+     },
+     {
+      "d": "2026-01-19",
+      "n": 17
+     },
+     {
+      "d": "2026-01-20",
+      "n": 0
+     },
+     {
+      "d": "2026-01-21",
+      "n": 0
+     },
+     {
+      "d": "2026-01-22",
+      "n": 32
+     },
+     {
+      "d": "2026-01-23",
+      "n": 19
+     },
+     {
+      "d": "2026-01-24",
+      "n": 36
+     },
+     {
+      "d": "2026-01-25",
+      "n": 29
+     },
+     {
+      "d": "2026-01-26",
+      "n": 39
+     },
+     {
+      "d": "2026-01-27",
+      "n": 17
+     },
+     {
+      "d": "2026-01-28",
+      "n": 22
+     },
+     {
+      "d": "2026-01-29",
+      "n": 21
+     },
+     {
+      "d": "2026-01-30",
+      "n": 0
+     },
+     {
+      "d": "2026-01-31",
+      "n": 57
+     },
+     {
+      "d": "2026-02-01",
+      "n": 41
+     },
+     {
+      "d": "2026-02-02",
+      "n": 0
+     },
+     {
+      "d": "2026-02-03",
+      "n": 35
+     },
+     {
+      "d": "2026-02-04",
+      "n": 13
+     },
+     {
+      "d": "2026-02-05",
+      "n": 21
+     },
+     {
+      "d": "2026-02-06",
+      "n": 20
+     },
+     {
+      "d": "2026-02-07",
+      "n": 31
+     },
+     {
+      "d": "2026-02-08",
+      "n": 45
+     },
+     {
+      "d": "2026-02-09",
+      "n": 26
+     },
+     {
+      "d": "2026-02-10",
+      "n": 0
+     },
+     {
+      "d": "2026-02-11",
+      "n": 14
+     },
+     {
+      "d": "2026-02-12",
+      "n": 9
+     },
+     {
+      "d": "2026-02-13",
+      "n": 21
+     },
+     {
+      "d": "2026-02-14",
+      "n": 0
+     },
+     {
+      "d": "2026-02-15",
+      "n": 46
+     },
+     {
+      "d": "2026-02-16",
+      "n": 0
+     },
+     {
+      "d": "2026-02-17",
+      "n": 0
+     },
+     {
+      "d": "2026-02-18",
+      "n": 0
+     },
+     {
+      "d": "2026-02-19",
+      "n": 35
+     },
+     {
+      "d": "2026-02-20",
+      "n": 35
+     },
+     {
+      "d": "2026-02-21",
+      "n": 47
+     },
+     {
+      "d": "2026-02-22",
+      "n": 43
+     },
+     {
+      "d": "2026-02-23",
+      "n": 38
+     },
+     {
+      "d": "2026-02-24",
+      "n": 17
+     },
+     {
+      "d": "2026-02-25",
+      "n": 21
+     },
+     {
+      "d": "2026-02-26",
+      "n": 44
+     },
+     {
+      "d": "2026-02-27",
+      "n": 0
+     },
+     {
+      "d": "2026-02-28",
+      "n": 0
+     },
+     {
+      "d": "2026-03-01",
+      "n": 40
+     },
+     {
+      "d": "2026-03-02",
+      "n": 41
+     },
+     {
+      "d": "2026-03-03",
+      "n": 40
+     },
+     {
+      "d": "2026-03-04",
+      "n": 32
+     },
+     {
+      "d": "2026-03-05",
+      "n": 43
+     },
+     {
+      "d": "2026-03-06",
+      "n": 28
+     },
+     {
+      "d": "2026-03-07",
+      "n": 38
+     },
+     {
+      "d": "2026-03-08",
+      "n": 37
+     },
+     {
+      "d": "2026-03-09",
+      "n": 42
+     },
+     {
+      "d": "2026-03-10",
+      "n": 21
+     },
+     {
+      "d": "2026-03-11",
+      "n": 40
+     },
+     {
+      "d": "2026-03-12",
+      "n": 0
+     },
+     {
+      "d": "2026-03-13",
+      "n": 0
+     },
+     {
+      "d": "2026-03-14",
+      "n": 46
+     },
+     {
+      "d": "2026-03-15",
+      "n": 0
+     },
+     {
+      "d": "2026-03-16",
+      "n": 31
+     },
+     {
+      "d": "2026-03-17",
+      "n": 0
+     },
+     {
+      "d": "2026-03-18",
+      "n": 0
+     },
+     {
+      "d": "2026-03-19",
+      "n": 31
+     },
+     {
+      "d": "2026-03-20",
+      "n": 0
+     },
+     {
+      "d": "2026-03-21",
+      "n": 35
+     },
+     {
+      "d": "2026-03-22",
+      "n": 35
+     },
+     {
+      "d": "2026-03-23",
+      "n": 27
+     },
+     {
+      "d": "2026-03-24",
+      "n": 33
+     },
+     {
+      "d": "2026-03-25",
+      "n": 21
+     },
+     {
+      "d": "2026-03-26",
+      "n": 0
+     },
+     {
+      "d": "2026-03-27",
+      "n": 0
+     },
+     {
+      "d": "2026-03-28",
+      "n": 39
+     },
+     {
+      "d": "2026-03-29",
+      "n": 39
+     },
+     {
+      "d": "2026-03-30",
+      "n": 0
+     },
+     {
+      "d": "2026-03-31",
+      "n": 24
+     },
+     {
+      "d": "2026-04-01",
+      "n": 34
+     },
+     {
+      "d": "2026-04-02",
+      "n": 0
+     },
+     {
+      "d": "2026-04-03",
+      "n": 36
+     },
+     {
+      "d": "2026-04-04",
+      "n": 44
+     },
+     {
+      "d": "2026-04-05",
+      "n": 26
+     },
+     {
+      "d": "2026-04-06",
+      "n": 34
+     },
+     {
+      "d": "2026-04-07",
+      "n": 39
+     },
+     {
+      "d": "2026-04-08",
+      "n": 24
+     },
+     {
+      "d": "2026-04-09",
+      "n": 31
+     },
+     {
+      "d": "2026-04-10",
+      "n": 35
+     },
+     {
+      "d": "2026-04-11",
+      "n": 22
+     },
+     {
+      "d": "2026-04-12",
+      "n": 35
+     },
+     {
+      "d": "2026-04-13",
+      "n": 35
+     },
+     {
+      "d": "2026-04-14",
+      "n": 0
+     },
+     {
+      "d": "2026-04-15",
+      "n": 0
+     },
+     {
+      "d": "2026-04-16",
+      "n": 24
+     },
+     {
+      "d": "2026-04-17",
+      "n": 36
+     },
+     {
+      "d": "2026-04-18",
+      "n": 54
+     },
+     {
+      "d": "2026-04-19",
+      "n": 22
+     },
+     {
+      "d": "2026-04-20",
+      "n": 24
+     },
+     {
+      "d": "2026-04-21",
+      "n": 28
+     },
+     {
+      "d": "2026-04-22",
+      "n": 10
+     },
+     {
+      "d": "2026-04-23",
+      "n": 10
+     },
+     {
+      "d": "2026-04-24",
+      "n": 14
+     },
+     {
+      "d": "2026-04-25",
+      "n": 0
+     },
+     {
+      "d": "2026-04-26",
+      "n": 17
+     },
+     {
+      "d": "2026-04-27",
+      "n": 24
+     },
+     {
+      "d": "2026-04-28",
+      "n": 7
+     },
+     {
+      "d": "2026-04-29",
+      "n": 0
+     },
+     {
+      "d": "2026-04-30",
+      "n": 13
+     },
+     {
+      "d": "2026-05-01",
+      "n": 32
+     },
+     {
+      "d": "2026-05-02",
+      "n": 11
+     },
+     {
+      "d": "2026-05-03",
+      "n": 38
+     },
+     {
+      "d": "2026-05-04",
+      "n": 0
+     },
+     {
+      "d": "2026-05-05",
+      "n": 0
+     },
+     {
+      "d": "2026-05-06",
+      "n": 0
+     },
+     {
+      "d": "2026-05-07",
+      "n": 19
+     },
+     {
+      "d": "2026-05-08",
+      "n": 13
+     },
+     {
+      "d": "2026-05-09",
+      "n": 21
+     },
+     {
+      "d": "2026-05-10",
+      "n": 18
+     },
+     {
+      "d": "2026-05-11",
+      "n": 0
+     },
+     {
+      "d": "2026-05-12",
+      "n": 0
+     },
+     {
+      "d": "2026-05-13",
+      "n": 10
+     },
+     {
+      "d": "2026-05-14",
+      "n": 7
+     },
+     {
+      "d": "2026-05-15",
+      "n": 25
+     },
+     {
+      "d": "2026-05-16",
+      "n": 11
+     },
+     {
+      "d": "2026-05-17",
+      "n": 20
+     },
+     {
+      "d": "2026-05-18",
+      "n": 19
+     },
+     {
+      "d": "2026-05-19",
+      "n": 10
+     },
+     {
+      "d": "2026-05-20",
+      "n": 15
+     },
+     {
+      "d": "2026-05-21",
+      "n": 2
+     },
+     {
+      "d": "2026-05-22",
+      "n": 15
+     },
+     {
+      "d": "2026-05-23",
+      "n": 28
+     },
+     {
+      "d": "2026-05-24",
+      "n": 15
+     },
+     {
+      "d": "2026-05-25",
+      "n": 20
+     },
+     {
+      "d": "2026-05-26",
+      "n": 12
+     },
+     {
+      "d": "2026-05-27",
+      "n": 0
+     },
+     {
+      "d": "2026-05-28",
+      "n": 15
+     },
+     {
+      "d": "2026-05-29",
+      "n": 18
+     },
+     {
+      "d": "2026-05-30",
+      "n": 13
+     },
+     {
+      "d": "2026-05-31",
+      "n": 26
+     },
+     {
+      "d": "2026-06-01",
+      "n": 17
+     },
+     {
+      "d": "2026-06-02",
+      "n": 15
+     },
+     {
+      "d": "2026-06-03",
+      "n": 10
+     },
+     {
+      "d": "2026-06-04",
+      "n": 0
+     },
+     {
+      "d": "2026-06-05",
+      "n": 16
+     },
+     {
+      "d": "2026-06-06",
+      "n": 11
+     },
+     {
+      "d": "2026-06-07",
+      "n": 3
+     },
+     {
+      "d": "2026-06-08",
+      "n": 6
+     },
+     {
+      "d": "2026-06-09",
+      "n": 0
+     },
+     {
+      "d": "2026-06-10",
+      "n": 10
+     },
+     {
+      "d": "2026-06-11",
+      "n": 12
+     },
+     {
+      "d": "2026-06-12",
+      "n": 4
+     },
+     {
+      "d": "2026-06-13",
+      "n": 17
+     },
+     {
+      "d": "2026-06-14",
+      "n": 10
+     },
+     {
+      "d": "2026-06-15",
+      "n": 11
+     },
+     {
+      "d": "2026-06-16",
+      "n": 8
+     },
+     {
+      "d": "2026-06-17",
+      "n": 9
+     },
+     {
+      "d": "2026-06-18",
+      "n": 0
+     },
+     {
+      "d": "2026-06-19",
+      "n": 3
+     },
+     {
+      "d": "2026-06-20",
+      "n": 9
+     },
+     {
+      "d": "2026-06-21",
+      "n": 17
+     },
+     {
+      "d": "2026-06-22",
+      "n": 24
+     },
+     {
+      "d": "2026-06-23",
+      "n": 20
+     },
+     {
+      "d": "2026-06-24",
+      "n": 3
+     },
+     {
+      "d": "2026-06-25",
+      "n": 0
+     },
+     {
+      "d": "2026-06-26",
+      "n": 3
+     },
+     {
+      "d": "2026-06-27",
+      "n": 12
+     },
+     {
+      "d": "2026-06-28",
+      "n": 10
+     },
+     {
+      "d": "2026-06-29",
+      "n": 11
+     },
+     {
+      "d": "2026-06-30",
+      "n": 5
+     },
+     {
+      "d": "2026-07-01",
+      "n": 25
+     },
+     {
+      "d": "2026-07-02",
+      "n": 13
+     },
+     {
+      "d": "2026-07-03",
+      "n": 9
+     },
+     {
+      "d": "2026-07-04",
+      "n": 15
+     },
+     {
+      "d": "2026-07-05",
+      "n": 11
+     },
+     {
+      "d": "2026-07-06",
+      "n": 8
+     },
+     {
+      "d": "2026-07-07",
+      "n": 6
+     },
+     {
+      "d": "2026-07-08",
+      "n": 0
+     },
+     {
+      "d": "2026-07-09",
+      "n": 0
+     },
+     {
+      "d": "2026-07-10",
+      "n": 0
+     },
+     {
+      "d": "2026-07-11",
+      "n": 8
+     },
+     {
+      "d": "2026-07-12",
+      "n": 4
+     },
+     {
+      "d": "2026-07-13",
+      "n": 0
+     },
+     {
+      "d": "2026-07-14",
+      "n": 0
+     },
+     {
+      "d": "2026-07-15",
+      "n": 18
+     },
+     {
+      "d": "2026-07-16",
+      "n": 10
+     },
+     {
+      "d": "2026-07-17",
+      "n": 0
+     },
+     {
+      "d": "2026-07-18",
+      "n": 6
+     },
+     {
+      "d": "2026-07-19",
+      "n": 0
+     },
+     {
+      "d": "2026-07-20",
+      "n": 4
+     },
+     {
+      "d": "2026-07-21",
+      "n": 0
+     },
+     {
+      "d": "2026-07-22",
+      "n": 0
+     },
+     {
+      "d": "2026-07-23",
+      "n": 8
+     },
+     {
+      "d": "2026-07-24",
+      "n": 0
+     },
+     {
+      "d": "2026-07-25",
+      "n": 25
+     },
+     {
+      "d": "2026-07-26",
+      "n": 16
+     },
+     {
+      "d": "2026-07-27",
+      "n": 0
+     },
+     {
+      "d": "2026-07-28",
+      "n": 12
+     },
+     {
+      "d": "2026-07-29",
+      "n": 0
+     },
+     {
+      "d": "2026-07-30",
+      "n": 1
+     },
+     {
+      "d": "2026-07-31",
+      "n": 4
+     },
+     {
+      "d": "2026-08-01",
+      "n": 25
+     },
+     {
+      "d": "2026-08-02",
+      "n": 23
+     },
+     {
+      "d": "2026-08-03",
+      "n": 10
+     },
+     {
+      "d": "2026-08-04",
+      "n": 0
+     },
+     {
+      "d": "2026-08-05",
+      "n": 14
+     },
+     {
+      "d": "2026-08-06",
+      "n": 6
+     },
+     {
+      "d": "2026-08-07",
+      "n": 2
+     },
+     {
+      "d": "2026-08-08",
+      "n": 9
+     },
+     {
+      "d": "2026-08-09",
+      "n": 0
+     },
+     {
+      "d": "2026-08-10",
+      "n": 0
+     },
+     {
+      "d": "2026-08-11",
+      "n": 0
+     },
+     {
+      "d": "2026-08-12",
+      "n": 8
+     },
+     {
+      "d": "2026-08-13",
+      "n": 0
+     },
+     {
+      "d": "2026-08-14",
+      "n": 14
+     },
+     {
+      "d": "2026-08-15",
+      "n": 14
+     },
+     {
+      "d": "2026-08-16",
+      "n": 12
+     },
+     {
+      "d": "2026-08-17",
+      "n": 5
+     },
+     {
+      "d": "2026-08-18",
+      "n": 11
+     },
+     {
+      "d": "2026-08-19",
+      "n": 31
+     },
+     {
+      "d": "2026-08-20",
+      "n": 6
+     },
+     {
+      "d": "2026-08-21",
+      "n": 18
+     },
+     {
+      "d": "2026-08-22",
+      "n": 18
+     },
+     {
+      "d": "2026-08-23",
+      "n": 0
+     },
+     {
+      "d": "2026-08-24",
+      "n": 3
+     },
+     {
+      "d": "2026-08-25",
+      "n": 14
+     },
+     {
+      "d": "2026-08-26",
+      "n": 19
+     },
+     {
+      "d": "2026-08-27",
+      "n": 0
+     },
+     {
+      "d": "2026-08-28",
+      "n": 13
+     },
+     {
+      "d": "2026-08-29",
+      "n": 0
+     },
+     {
+      "d": "2026-08-30",
+      "n": 0
+     },
+     {
+      "d": "2026-08-31",
+      "n": 15
+     },
+     {
+      "d": "2026-09-01",
+      "n": 25
+     },
+     {
+      "d": "2026-09-02",
+      "n": 8
+     },
+     {
+      "d": "2026-09-03",
+      "n": 5
+     },
+     {
+      "d": "2026-09-04",
+      "n": 5
+     },
+     {
+      "d": "2026-09-05",
+      "n": 0
+     },
+     {
+      "d": "2026-09-06",
+      "n": 45
+     },
+     {
+      "d": "2026-09-07",
+      "n": 31
+     },
+     {
+      "d": "2026-09-08",
+      "n": 21
+     },
+     {
+      "d": "2026-09-09",
+      "n": 16
+     },
+     {
+      "d": "2026-09-10",
+      "n": 0
+     },
+     {
+      "d": "2026-09-11",
+      "n": 4
+     },
+     {
+      "d": "2026-09-12",
+      "n": 34
+     },
+     {
+      "d": "2026-09-13",
+      "n": 14
+     },
+     {
+      "d": "2026-09-14",
+      "n": 29
+     },
+     {
+      "d": "2026-09-15",
+      "n": 12
+     },
+     {
+      "d": "2026-09-16",
+      "n": 24
+     },
+     {
+      "d": "2026-09-17",
+      "n": 21
+     },
+     {
+      "d": "2026-09-18",
+      "n": 0
+     },
+     {
+      "d": "2026-09-19",
+      "n": 18
+     },
+     {
+      "d": "2026-09-20",
+      "n": 25
+     },
+     {
+      "d": "2026-09-21",
+      "n": 21
+     },
+     {
+      "d": "2026-09-22",
+      "n": 22
+     },
+     {
+      "d": "2026-09-23",
+      "n": 12
+     },
+     {
+      "d": "2026-09-24",
+      "n": 22
+     },
+     {
+      "d": "2026-09-25",
+      "n": 0
+     },
+     {
+      "d": "2026-09-26",
+      "n": 31
+     },
+     {
+      "d": "2026-09-27",
+      "n": 35
+     },
+     {
+      "d": "2026-09-28",
+      "n": 27
+     },
+     {
+      "d": "2026-09-29",
+      "n": 214
+     },
+     {
+      "d": "2026-09-30",
+      "n": 18
+     },
+     {
+      "d": "2026-10-01",
+      "n": 31
+     },
+     {
+      "d": "2026-10-02",
+      "n": 17
+     },
+     {
+      "d": "2026-10-03",
+      "n": 0
+     },
+     {
+      "d": "2026-10-04",
+      "n": 0
+     },
+     {
+      "d": "2026-10-05",
+      "n": 18
+     },
+     {
+      "d": "2026-10-06",
+      "n": 23
+     },
+     {
+      "d": "2026-10-07",
+      "n": 0
+     },
+     {
+      "d": "2026-10-08",
+      "n": 0
+     },
+     {
+      "d": "2026-10-09",
+      "n": 37
+     },
+     {
+      "d": "2026-10-10",
+      "n": 31
+     },
+     {
+      "d": "2026-10-11",
+      "n": 24
+     },
+     {
+      "d": "2026-10-12",
+      "n": 19
+     },
+     {
+      "d": "2026-10-13",
+      "n": 0
+     },
+     {
+      "d": "2026-10-14",
+      "n": 30
+     },
+     {
+      "d": "2026-10-15",
+      "n": 47
+     },
+     {
+      "d": "2026-10-16",
+      "n": 0
+     },
+     {
+      "d": "2026-10-17",
+      "n": 34
+     },
+     {
+      "d": "2026-10-18",
+      "n": 46
+     },
+     {
+      "d": "2026-10-19",
+      "n": 27
+     },
+     {
+      "d": "2026-10-20",
+      "n": 35
+     },
+     {
+      "d": "2026-10-21",
+      "n": 28
+     },
+     {
+      "d": "2026-10-22",
+      "n": 0
+     },
+     {
+      "d": "2026-10-23",
+      "n": 34
+     },
+     {
+      "d": "2026-10-24",
+      "n": 37
+     },
+     {
+      "d": "2026-10-25",
+      "n": 48
+     },
+     {
+      "d": "2026-10-26",
+      "n": 22
+     },
+     {
+      "d": "2026-10-27",
+      "n": 29
+     },
+     {
+      "d": "2026-10-28",
+      "n": 0
+     },
+     {
+      "d": "2026-10-29",
+      "n": 31
+     },
+     {
+      "d": "2026-10-30",
+      "n": 29
+     },
+     {
+      "d": "2026-10-31",
+      "n": 43
+     },
+     {
+      "d": "2026-11-01",
+      "n": 39
+     },
+     {
+      "d": "2026-11-02",
+      "n": 31
+     },
+     {
+      "d": "2026-11-03",
+      "n": 45
+     },
+     {
+      "d": "2026-11-04",
+      "n": 44
+     },
+     {
+      "d": "2026-11-05",
+      "n": 29
+     },
+     {
+      "d": "2026-11-06",
+      "n": 39
+     },
+     {
+      "d": "2026-11-07",
+      "n": 33
+     },
+     {
+      "d": "2026-11-08",
+      "n": 35
+     },
+     {
+      "d": "2026-11-09",
+      "n": 35
+     },
+     {
+      "d": "2026-11-10",
+      "n": 33
+     },
+     {
+      "d": "2026-11-11",
+      "n": 37
+     },
+     {
+      "d": "2026-11-12",
+      "n": 29
+     },
+     {
+      "d": "2026-11-13",
+      "n": 34
+     },
+     {
+      "d": "2026-11-14",
+      "n": 47
+     },
+     {
+      "d": "2026-11-15",
+      "n": 44
+     },
+     {
+      "d": "2026-11-16",
+      "n": 21
+     },
+     {
+      "d": "2026-11-17",
+      "n": 19
+     },
+     {
+      "d": "2026-11-18",
+      "n": 0
+     },
+     {
+      "d": "2026-11-19",
+      "n": 27
+     },
+     {
+      "d": "2026-11-20",
+      "n": 31
+     },
+     {
+      "d": "2026-11-21",
+      "n": 28
+     },
+     {
+      "d": "2026-11-22",
+      "n": 0
+     },
+     {
+      "d": "2026-11-23",
+      "n": 37
+     },
+     {
+      "d": "2026-11-24",
+      "n": 37
+     },
+     {
+      "d": "2026-11-25",
+      "n": 29
+     },
+     {
+      "d": "2026-11-26",
+      "n": 9
+     },
+     {
+      "d": "2026-11-27",
+      "n": 27
+     },
+     {
+      "d": "2026-11-28",
+      "n": 48
+     },
+     {
+      "d": "2026-11-29",
+      "n": 0
+     },
+     {
+      "d": "2026-11-30",
+      "n": 0
+     },
+     {
+      "d": "2026-12-01",
+      "n": 38
+     },
+     {
+      "d": "2026-12-02",
+      "n": 24
+     },
+     {
+      "d": "2026-12-03",
+      "n": 38
+     },
+     {
+      "d": "2026-12-04",
+      "n": 0
+     },
+     {
+      "d": "2026-12-05",
+      "n": 37
+     },
+     {
+      "d": "2026-12-06",
+      "n": 0
+     },
+     {
+      "d": "2026-12-07",
+      "n": 34
+     },
+     {
+      "d": "2026-12-08",
+      "n": 32
+     },
+     {
+      "d": "2026-12-09",
+      "n": 38
+     },
+     {
+      "d": "2026-12-10",
+      "n": 19
+     },
+     {
+      "d": "2026-12-11",
+      "n": 20
+     },
+     {
+      "d": "2026-12-12",
+      "n": 34
+     },
+     {
+      "d": "2026-12-13",
+      "n": 0
+     },
+     {
+      "d": "2026-12-14",
+      "n": 31
+     },
+     {
+      "d": "2026-12-15",
+      "n": 26
+     },
+     {
+      "d": "2026-12-16",
+      "n": 30
+     },
+     {
+      "d": "2026-12-17",
+      "n": 22
+     },
+     {
+      "d": "2026-12-18",
+      "n": 19
+     },
+     {
+      "d": "2026-12-19",
+      "n": 39
+     },
+     {
+      "d": "2026-12-20",
+      "n": 35
+     },
+     {
+      "d": "2026-12-21",
+      "n": 0
+     },
+     {
+      "d": "2026-12-22",
+      "n": 24
+     },
+     {
+      "d": "2026-12-23",
+      "n": 14
+     },
+     {
+      "d": "2026-12-24",
+      "n": 0
+     },
+     {
+      "d": "2026-12-25",
+      "n": 26
+     },
+     {
+      "d": "2026-12-26",
+      "n": 39
+     },
+     {
+      "d": "2026-12-27",
+      "n": 17
+     },
+     {
+      "d": "2026-12-28",
+      "n": 27
+     },
+     {
+      "d": "2026-12-29",
+      "n": 26
+     },
+     {
+      "d": "2026-12-30",
+      "n": 34
+     },
+     {
+      "d": "2026-12-31",
+      "n": 17
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "longest_streak",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": {
+    "type": "calendar-heatmap",
+    "data": "stat.daily"
+   },
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s08",
+   "chapter": "rhythm",
+   "purpose": "Demo of the spike layout.",
+   "layout": "spike",
+   "palette": "hotpink-orange",
+   "headline": "prompts in one day.",
+   "support": "2026-09-29: the busiest day of the demo year.",
+   "stat": {
+    "value": 214,
+    "label": "prompts",
+    "date": "2026-09-29",
+    "top": [
+     [
+      "2026-09-29",
+      214
+     ],
+     [
+      "2026-01-31",
+      57
+     ],
+     [
+      "2026-04-18",
+      54
+     ],
+     [
+      "2026-10-25",
+      48
+     ],
+     [
+      "2026-11-28",
+      48
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "finding": "busiest_day_prompts",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s09",
+   "chapter": "rhythm",
+   "purpose": "Demo of the split-mood layout.",
+   "layout": "split-mood",
+   "palette": "day-night",
+   "headline": "Daytime you vs 1 am you.",
+   "support": "Share of prompts labelled frustrated. After midnight it's 4× higher.",
+   "stat": {
+    "a": 2.1,
+    "a_label": "before noon",
+    "b": 8.4,
+    "b_label": "midnight to 5 am",
+    "ratio": 4.0
+   },
+   "sources": [
+    {
+     "finding": "frustration_by_hour_band",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "semantic",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "dex_calm",
+    "dex_chaos"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Frustration is a semantic label.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s10",
+   "chapter": "colleagues",
+   "purpose": "Demo of the colleagues layout.",
+   "layout": "colleagues",
+   "palette": "peach-cobalt",
+   "headline": "Meet your coworkers.",
+   "support": "Codex led the spring. Claude Code took over by autumn.",
+   "stat": {
+    "claude": 3677,
+    "codex": 3269,
+    "monthly": [
+     {
+      "month": "2026-01",
+      "claude": 185,
+      "codex": 450
+     },
+     {
+      "month": "2026-02",
+      "claude": 200,
+      "codex": 402
+     },
+     {
+      "month": "2026-03",
+      "claude": 286,
+      "codex": 477
+     },
+     {
+      "month": "2026-04",
+      "claude": 282,
+      "codex": 396
+     },
+     {
+      "month": "2026-05",
+      "claude": 198,
+      "codex": 235
+     },
+     {
+      "month": "2026-06",
+      "claude": 138,
+      "codex": 138
+     },
+     {
+      "month": "2026-07",
+      "claude": 109,
+      "codex": 94
+     },
+     {
+      "month": "2026-08",
+      "claude": 169,
+      "codex": 121
+     },
+     {
+      "month": "2026-09",
+      "claude": 461,
+      "codex": 278
+     },
+     {
+      "month": "2026-10",
+      "claude": 480,
+      "codex": 240
+     },
+     {
+      "month": "2026-11",
+      "claude": 614,
+      "codex": 253
+     },
+     {
+      "month": "2026-12",
+      "claude": 555,
+      "codex": 185
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "monthly_prompts_by_platform",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "bg_peach_cobalt",
+    "clo_sheet",
+    "dex_sheet"
+   ],
+   "viz": {
+    "type": "mirrored-waves",
+    "data": "stat.monthly"
+   },
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s11",
+   "chapter": "colleagues",
+   "purpose": "Demo of the job-split layout.",
+   "layout": "job-split",
+   "palette": "peach-cobalt",
+   "headline": "Same office, different jobs.",
+   "support": "What each agent mostly worked on, by session.",
+   "stat": {
+    "claude": [
+     [
+      "feature_development",
+      34
+     ],
+     [
+      "debugging",
+      22
+     ],
+     [
+      "design_ui_ux",
+      15
+     ],
+     [
+      "testing_quality_assurance",
+      11
+     ],
+     [
+      "content_documentation",
+      8
+     ]
+    ],
+    "codex": [
+     [
+      "debugging",
+      31
+     ],
+     [
+      "feature_development",
+      27
+     ],
+     [
+      "infrastructure_deployment",
+      14
+     ],
+     [
+      "research_experimentation",
+      10
+     ],
+     [
+      "other",
+      6
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "finding": "category_mix_by_agent",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "semantic",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Task categories are semantic labels.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s12",
+   "chapter": "colleagues",
+   "purpose": "Demo of the relay layout.",
+   "layout": "relay",
+   "palette": "cobalt-peach",
+   "headline": "Codex starts it. Claude finishes it.",
+   "support": "In 112 tasks that used both agents.",
+   "stat": {
+    "items": [
+     {
+      "value": 71,
+      "label": "of 112 shared tasks were opened by Codex"
+     },
+     {
+      "value": 83,
+      "label": "of 112 were closed by Claude Code"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "agent_stage_roles",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "estimate",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "relay"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Tasks are grouped heuristically.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s13",
+   "chapter": "colleagues",
+   "purpose": "Demo of the breakup layout.",
+   "layout": "breakup",
+   "palette": "cherry-cream",
+   "headline": "64 hand-offs. 9 of them were personal.",
+   "support": "Times they switched agents mid-task, and times it was right after a frustrated message.",
+   "stat": {
+    "value": 64,
+    "label": "hand-offs",
+    "betrayal": 9
+   },
+   "sources": [
+    {
+     "finding": "task_episodes",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "estimate",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "breakup"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s14",
+   "chapter": "colleagues",
+   "purpose": "Demo of the quote-stack layout.",
+   "layout": "quote-stack",
+   "palette": "cobalt-peach",
+   "headline": "The rescue missions.",
+   "support": "When one agent got stuck, the other one was sent in. With notes.",
+   "stat": {
+    "value": 17,
+    "label": "briefed hand-offs"
+   },
+   "sources": [
+    {
+     "finding": "task_episodes",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "estimate",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "rescue"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text",
+   "quotes": [
+    {
+     "text": "codex got stuck on the date parser, can you take a look?",
+     "when": "2026-06-02 16:30",
+     "platform": "claude_code",
+     "project": "weather-cli",
+     "quote_id": "D004",
+     "private": true
+    },
+    {
+     "text": "please run the tests before telling me it works",
+     "when": "2026-05-20 14:03",
+     "platform": "claude_code",
+     "project": "recipe-box",
+     "quote_id": "D003",
+     "private": true
+    },
+    {
+     "text": "just do the whole thing, I trust you",
+     "when": "2026-09-28 20:45",
+     "platform": "claude_code",
+     "project": "retro-blog",
+     "quote_id": "D008",
+     "private": true
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "chapter": "drama",
+   "purpose": "Demo of the bubbles layout.",
+   "layout": "bubbles",
+   "palette": "hotpink-orange",
+   "headline": "They call them “buddy”.",
+   "support": "Mostly when things were going fine. Mostly.",
+   "stat": {
+    "items": [
+     {
+      "word": "buddy",
+      "n": 41
+     },
+     {
+      "word": "champ",
+      "n": 17
+     },
+     {
+      "word": "pal",
+      "n": 12
+     },
+     {
+      "word": "chief",
+      "n": 9
+     },
+     {
+      "word": "captain",
+      "n": 7
+     },
+     {
+      "word": "legend",
+      "n": 5
+     },
+     {
+      "word": "boss",
+      "n": 4
+     },
+     {
+      "word": "friend",
+      "n": 3
+     },
+     {
+      "word": "sir",
+      "n": 2
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "nicknames",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "obj_bubbles"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s16",
+   "chapter": "drama",
+   "purpose": "Demo of the ledger layout.",
+   "layout": "ledger",
+   "palette": "cream-cherry",
+   "headline": "Manners, measured.",
+   "support": "Not rude. Just very, very efficient.",
+   "stat": {
+    "items": [
+     {
+      "word": "ship it",
+      "n": 318
+     },
+     {
+      "word": "ok",
+      "n": 204
+     },
+     {
+      "word": "please",
+      "n": 96
+     },
+     {
+      "word": "thanks",
+      "n": 41,
+      "highlight": true
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "gratitude_total",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s17",
+   "chapter": "drama",
+   "purpose": "Demo of the swear-jar layout.",
+   "layout": "swear-jar",
+   "palette": "yellow-plum",
+   "headline": "The swear jar: 23 coins.",
+   "support": "Only 23 prompts all year, and it was usually this word.",
+   "stat": {
+    "top": {
+     "word": "heck",
+     "n": 14
+    },
+    "censor": true
+   },
+   "sources": [
+    {
+     "finding": "profanity",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "obj_swearjar"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s18",
+   "chapter": "drama",
+   "purpose": "Demo of the meters layout.",
+   "layout": "meters",
+   "palette": "lavender-cobalt",
+   "headline": "Is it stuck?",
+   "support": "Three favourite ways of asking an agent to hurry up.",
+   "stat": {
+    "items": [
+     {
+      "n": 38,
+      "label": "“is it stuck?” check-ins"
+     },
+     {
+      "n": 12,
+      "label": "messages in CAPS"
+     },
+     {
+      "n": 9,
+      "label": "messages with !!!"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "stuck_checks",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s19",
+   "chapter": "drama",
+   "purpose": "Demo of the glitch-collage layout.",
+   "layout": "glitch-collage",
+   "palette": "cherry-cream",
+   "headline": "July 6–8: the meltdown.",
+   "support": "One budget app, one rounding error, three days.",
+   "stat": {
+    "days": 3
+   },
+   "sources": [
+    {
+     "finding": "caps_lock_moments",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "bg_punk",
+    "dex_chaos"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Verbatim messages; private by default in exports.",
+   "shareable": false,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text",
+   "quotes": [
+    {
+     "text": "IT WAS WORKING FIVE MINUTES AGO",
+     "when": "2026-07-07 01:58",
+     "platform": "codex",
+     "project": "budget-buddy",
+     "quote_id": "D006",
+     "private": true
+    },
+    {
+     "text": "why is the sidebar purple. I never asked for purple",
+     "when": "2026-04-11 00:42",
+     "platform": "codex",
+     "project": "pixel-garden",
+     "quote_id": "D002",
+     "private": true
+    },
+    {
+     "text": "fine. FINE. use tabs",
+     "when": "2026-12-01 02:30",
+     "platform": "claude_code",
+     "project": "chess-clock",
+     "quote_id": "D011",
+     "private": true
+    },
+    {
+     "text": "is it stuck?",
+     "when": "2026-10-03 23:59",
+     "platform": "codex",
+     "project": "dice-roller",
+     "quote_id": "D009",
+     "private": true
+    },
+    {
+     "text": "tiny tweak: move everything",
+     "when": "2026-11-14 10:05",
+     "platform": "codex",
+     "project": "markdown-notes",
+     "quote_id": "D010",
+     "private": true
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "chapter": "drama",
+   "purpose": "Demo of the quote-poster layout.",
+   "layout": "quote-poster",
+   "palette": "hotpink-orange",
+   "headline": "July 7, 01:58.",
+   "support": "When the budget stopped adding up.",
+   "stat": null,
+   "sources": [
+    {
+     "finding": "caps_lock_moments",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": false,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text",
+   "quotes": [
+    {
+     "text": "IT WAS WORKING FIVE MINUTES AGO",
+     "when": "2026-07-07 01:58",
+     "platform": "codex",
+     "project": "budget-buddy",
+     "quote_id": "D006",
+     "private": true
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "chapter": "drama",
+   "purpose": "Demo of the story layout.",
+   "layout": "story",
+   "palette": "peach-cobalt",
+   "headline": "“Done.” Then came the tests.",
+   "support": "A fix that was announced before it was verified.",
+   "stat": null,
+   "sources": [],
+   "assets": [
+    "clo_sheet"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Outcome as evidenced in the conversation.",
+   "shareable": false,
+   "duration": 12,
+   "mobile": "stacked, type scales down, art behind text",
+   "story": {
+    "title": "Done, then the tests",
+    "platform": "claude_code",
+    "beats": [
+     {
+      "time": "2026-05-20 13:40",
+      "event": "Asked for a fix to the recipe scaler."
+     },
+     {
+      "time": "2026-05-20 13:52",
+      "event": "The agent reported it done."
+     },
+     {
+      "time": "2026-05-20 14:03",
+      "event": "Asked for the tests to be run first."
+     },
+     {
+      "time": "2026-05-20 14:20",
+      "event": "Two failures found and fixed."
+     }
+    ],
+    "quotes": [
+     {
+      "text": "please run the tests before telling me it works",
+      "quote_id": "D003"
+     }
+    ],
+    "outcome": "Tests passed after a second round of fixes."
+   }
+  },
+  {
+   "id": "s22",
+   "chapter": "multiverse",
+   "purpose": "Demo of the planets layout.",
+   "layout": "planets",
+   "palette": "yellow-plum",
+   "headline": "{value} worlds.",
+   "support": "Each planet is a project, sized by how much they talked about it.",
+   "stat": {
+    "value": 18,
+    "planets": [
+     {
+      "name": "todo-app",
+      "prompts": 1424,
+      "claude": 1049,
+      "codex": 375
+     },
+     {
+      "name": "pixel-garden",
+      "prompts": 825,
+      "claude": 437,
+      "codex": 388
+     },
+     {
+      "name": "recipe-box",
+      "prompts": 584,
+      "claude": 117,
+      "codex": 467
+     },
+     {
+      "name": "weather-cli",
+      "prompts": 455,
+      "claude": 154,
+      "codex": 301
+     },
+     {
+      "name": "haiku-bot",
+      "prompts": 397,
+      "claude": 88,
+      "codex": 309
+     },
+     {
+      "name": "budget-buddy",
+      "prompts": 333,
+      "claude": 127,
+      "codex": 206
+     },
+     {
+      "name": "plant-tracker",
+      "prompts": 273,
+      "claude": 157,
+      "codex": 116
+     },
+     {
+      "name": "retro-blog",
+      "prompts": 253,
+      "claude": 147,
+      "codex": 106
+     },
+     {
+      "name": "dice-roller",
+      "prompts": 234,
+      "claude": 154,
+      "codex": 80
+     },
+     {
+      "name": "markdown-notes",
+      "prompts": 194,
+      "claude": 46,
+      "codex": 148
+     },
+     {
+      "name": "chess-clock",
+      "prompts": 191,
+      "claude": 146,
+      "codex": 45
+     },
+     {
+      "name": "tiny-crm",
+      "prompts": 166,
+      "claude": 71,
+      "codex": 95
+     },
+     {
+      "name": "color-picker",
+      "prompts": 155,
+      "claude": 104,
+      "codex": 51
+     },
+     {
+      "name": "snake-game",
+      "prompts": 138,
+      "claude": 28,
+      "codex": 110
+     },
+     {
+      "name": "habit-loop",
+      "prompts": 138,
+      "claude": 110,
+      "codex": 28
+     },
+     {
+      "name": "photo-sorter",
+      "prompts": 129,
+      "claude": 100,
+      "codex": 29
+     },
+     {
+      "name": "quiz-maker",
+      "prompts": 134,
+      "claude": 94,
+      "codex": 40
+     },
+     {
+      "name": "lunch-roulette",
+      "prompts": 115,
+      "claude": 55,
+      "codex": 60
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "top_projects_by_human_prompts",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "obj_planets"
+   ],
+   "viz": {
+    "type": "bubble-orbit",
+    "data": "stat.planets"
+   },
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s23",
+   "chapter": "multiverse",
+   "purpose": "Demo of the ranked layout.",
+   "layout": "ranked",
+   "palette": "acid-black",
+   "headline": "The top five.",
+   "support": "Ranked by prompts. Active time is an estimate.",
+   "stat": {
+    "items": [
+     {
+      "name": "todo-app",
+      "value": 1424,
+      "detail": "~158 h · 50 days"
+     },
+     {
+      "name": "pixel-garden",
+      "value": 825,
+      "detail": "~92 h · 90 days"
+     },
+     {
+      "name": "recipe-box",
+      "value": 584,
+      "detail": "~65 h · 51 days"
+     },
+     {
+      "name": "weather-cli",
+      "value": 455,
+      "detail": "~51 h · 23 days"
+     },
+     {
+      "name": "haiku-bot",
+      "value": 397,
+      "detail": "~44 h · 72 days"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "top_projects_by_human_prompts",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s24",
+   "chapter": "multiverse",
+   "purpose": "Demo of the graveyard layout.",
+   "layout": "graveyard",
+   "palette": "lavender-cobalt",
+   "headline": "7 projects lived exactly one day.",
+   "support": "And October alone started 4 new ones.",
+   "stat": {
+    "value": 7,
+    "label": "one-day projects",
+    "new_per_month": {
+     "2026-01": 2,
+     "2026-02": 1,
+     "2026-03": 1,
+     "2026-04": 2,
+     "2026-05": 0,
+     "2026-06": 1,
+     "2026-07": 1,
+     "2026-08": 2,
+     "2026-09": 1,
+     "2026-10": 4,
+     "2026-11": 2,
+     "2026-12": 1
+    }
+   },
+   "sources": [
+    {
+     "finding": "one_day_projects",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "obj_tombstones"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s25",
+   "chapter": "multiverse",
+   "purpose": "Demo of the resurrection layout.",
+   "layout": "resurrection",
+   "palette": "acid-black",
+   "headline": "142 days dormant. Then back.",
+   "support": "{project} came back in November after almost five months.",
+   "stat": {
+    "value": 142,
+    "unit": "days",
+    "project": "habit-loop",
+    "sticker": "could also be missing history"
+   },
+   "sources": [
+    {
+     "finding": "resurrected_projects",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "estimate",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Dormancy can also mean missing history.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s26",
+   "chapter": "multiverse",
+   "purpose": "Demo of the maze layout.",
+   "layout": "maze",
+   "palette": "chrome-uv",
+   "headline": "38% of the time, it got bigger.",
+   "support": "Share of longer sessions where the task grew after the first prompt.",
+   "stat": {
+    "value": 38,
+    "unit": "%"
+   },
+   "sources": [
+    {
+     "finding": "scope_expansion_rate",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "semantic",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "obj_maze"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Semantic label.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s27",
+   "chapter": "multiverse",
+   "purpose": "Demo of the terminal layout.",
+   "layout": "terminal",
+   "palette": "acid-black",
+   "headline": "npm test",
+   "support": "Their agents ran it over two thousand times.",
+   "stat": {
+    "value": 2318,
+    "unit": "times",
+    "others": [
+     {
+      "cmd": "git status",
+      "n": 1902
+     },
+     {
+      "cmd": "ls",
+      "n": 880
+     },
+     {
+      "cmd": "git diff",
+      "n": 611
+     },
+     {
+      "cmd": "npm run build",
+      "n": 402
+     },
+     {
+      "cmd": "python -m pytest",
+      "n": 150
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "most_repeated_commands",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s28",
+   "chapter": "multiverse",
+   "purpose": "Demo of the marathon layout.",
+   "layout": "marathon",
+   "palette": "midnight",
+   "headline": "The longest session started with this:",
+   "support": "93 prompts later, it was still going.",
+   "stat": {
+    "value": 6.5,
+    "unit": "h",
+    "sticker": "estimate: ≤5-min activity gaps"
+   },
+   "sources": [
+    {
+     "finding": "longest_session_active",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "estimate",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Active time is an estimate.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text",
+   "quotes": [
+    {
+     "text": "this time for real: last change",
+     "when": "2026-12-12 21:10",
+     "platform": "claude_code",
+     "project": "todo-app",
+     "quote_id": "D012",
+     "private": true
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "chapter": "evolution",
+   "purpose": "Demo of the shrinking-type layout.",
+   "layout": "shrinking-type",
+   "palette": "acid-black",
+   "headline": "Getting to the point.",
+   "support": "Median prompt length by quarter.",
+   "stat": {
+    "series": [
+     {
+      "q": "Q1",
+      "chars": 142
+     },
+     {
+      "q": "Q2",
+      "chars": 118
+     },
+     {
+      "q": "Q3",
+      "chars": 81
+     },
+     {
+      "q": "Q4",
+      "chars": 54
+     }
+    ],
+    "unit": "chars"
+   },
+   "sources": [
+    {
+     "finding": "prompt_length_trend",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "bg_acid"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s30",
+   "chapter": "evolution",
+   "purpose": "Demo of the trend-duo layout.",
+   "layout": "trend-duo",
+   "palette": "acid-black",
+   "headline": "Letting go, and checking more.",
+   "support": "Share of prompts asking the agent to act alone, and to verify.",
+   "stat": {
+    "a": [
+     {
+      "q": "Q1",
+      "pct": 4.2
+     },
+     {
+      "q": "Q2",
+      "pct": 6.8
+     },
+     {
+      "q": "Q3",
+      "pct": 9.1
+     },
+     {
+      "q": "Q4",
+      "pct": 12.5
+     }
+    ],
+    "b": [
+     {
+      "q": "Q1",
+      "pct": 3.0
+     },
+     {
+      "q": "Q2",
+      "pct": 5.5
+     },
+     {
+      "q": "Q3",
+      "pct": 7.9
+     },
+     {
+      "q": "Q4",
+      "pct": 10.2
+     }
+    ],
+    "a_label": "“just do it”",
+    "b_label": "“test it / verify it”"
+   },
+   "sources": [
+    {
+     "finding": "autonomy_trend",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "semantic",
+     "n": null,
+     "limitations": null
+    },
+    {
+     "finding": "verify_trend",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "semantic",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s31",
+   "chapter": "evolution",
+   "purpose": "Demo of the pie-plan layout.",
+   "layout": "pie-plan",
+   "palette": "lavender-cobalt",
+   "headline": "Plan first? Sometimes.",
+   "support": "Share of sessions whose first prompt asks for a plan.",
+   "stat": {
+    "value": 21.5
+   },
+   "sources": [
+    {
+     "finding": "plan_first_sessions",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "semantic",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s32",
+   "chapter": "finale",
+   "purpose": "Demo of the awards layout.",
+   "layout": "awards",
+   "palette": "chrome-uv",
+   "headline": "The demo awards.",
+   "support": "Fictional numbers, questionable trophies.",
+   "stat": {
+    "items": [
+     {
+      "award": "The Night Shift",
+      "winner": "470 prompts after midnight"
+     },
+     {
+      "award": "Most Typed",
+      "winner": "“ship it” ×318"
+     },
+     {
+      "award": "Longest Streak",
+      "winner": "47 days"
+     },
+     {
+      "award": "Most Corrections in a Row",
+      "winner": "11 prompts"
+     },
+     {
+      "award": "Agent Switches",
+      "winner": "64 times"
+     },
+     {
+      "award": "Gentlest Swear",
+      "winner": "“heck” ×14"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "late_night_share",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "trophy_duo"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s33",
+   "chapter": "finale",
+   "purpose": "Demo of the trading-card layout.",
+   "layout": "trading-card",
+   "palette": "holo",
+   "headline": "The Weekend Refactorer.",
+   "support": "Rewrites things on Saturdays, asks for tests on Sundays, and keeps everything moving with “ship it”.",
+   "stat": {
+    "traits": [
+     {
+      "label": "Night",
+      "value": "7% after midnight"
+     },
+     {
+      "label": "Delegation",
+      "value": "4.2% → 12.5%"
+     },
+     {
+      "label": "Verification",
+      "value": "3.0% → 10.2%"
+     },
+     {
+      "label": "Signature move",
+      "value": "“ship it” ×318"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "night_owl_profile",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "card_owl"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": "Playful editorial interpretation, not a personality test.",
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s34",
+   "chapter": "finale",
+   "purpose": "Demo of the summary layout.",
+   "layout": "summary",
+   "palette": "chrome-uv",
+   "headline": "Ship it, please. 2026.",
+   "support": "The demo year in one card.",
+   "stat": {
+    "items": [
+     {
+      "value": 6946,
+      "label": "prompts"
+     },
+     {
+      "value": 282,
+      "label": "active days"
+     },
+     {
+      "value": 470,
+      "label": "after midnight"
+     },
+     {
+      "value": 47,
+      "label": "day streak"
+     },
+     {
+      "value": 318,
+      "label": "“ship it”"
+     },
+     {
+      "value": 64,
+      "label": "agent hand-offs"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "finding": "total_human_prompts",
+     "method": "Count of demo prompts (fictional sample data).",
+     "kind": "measured",
+     "n": null,
+     "limitations": null
+    }
+   ],
+   "assets": [
+    "bg_iridescent_uv",
+    "card_owl"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  },
+  {
+   "id": "s35",
+   "chapter": "finale",
+   "purpose": "Demo of the outro layout.",
+   "layout": "outro",
+   "palette": "midnight",
+   "headline": "See you at midnight.",
+   "support": "This was demo data. Run the kit on your own history to get your Wrapped.",
+   "stat": null,
+   "sources": [],
+   "assets": [
+    "night_duo"
+   ],
+   "viz": null,
+   "motion": "orchestrated",
+   "caveat": null,
+   "shareable": true,
+   "duration": 7,
+   "mobile": "stacked, type scales down, art behind text"
+  }
+ ]
+}

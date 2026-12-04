@@ -1,0 +1,226 @@
+[
+ {
+  "id": "W001",
+  "rank": 1,
+  "title": "Night owl certified",
+  "category": "rhythm",
+  "headline": "470 prompts between midnight and 4 am",
+  "kind": "measured",
+  "confidence": 0.86,
+  "narrative": "Demo narrative for “Night owl certified”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 5,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_1",
+    "method": "Fictional method description.",
+    "kind": "measured",
+    "n": 1037,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"470 prompts between midnight and 4 am\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ },
+ {
+  "id": "W002",
+  "rank": 2,
+  "title": "Busiest day",
+  "category": "rhythm",
+  "headline": "214 prompts on 2026-09-29",
+  "kind": "measured",
+  "confidence": 0.82,
+  "narrative": "Demo narrative for “Busiest day”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 5,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_2",
+    "method": "Fictional method description.",
+    "kind": "measured",
+    "n": 1074,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"214 prompts on 2026-09-29\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ },
+ {
+  "id": "W003",
+  "rank": 3,
+  "title": "The relay",
+  "category": "colleagues",
+  "headline": "Codex opened 71 of 112 shared tasks",
+  "kind": "estimate",
+  "confidence": 0.78,
+  "narrative": "Demo narrative for “The relay”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 3,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_3",
+    "method": "Fictional method description.",
+    "kind": "estimate",
+    "n": 1111,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"Codex opened 71 of 112 shared tasks\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ },
+ {
+  "id": "W004",
+  "rank": 4,
+  "title": "Buddy, the nickname",
+  "category": "drama",
+  "headline": "“buddy” ×41",
+  "kind": "measured",
+  "confidence": 0.74,
+  "narrative": "Demo narrative for “Buddy, the nickname”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 5,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_4",
+    "method": "Fictional method description.",
+    "kind": "measured",
+    "n": 1148,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"\\u201cbuddy\\u201d \\u00d741\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ },
+ {
+  "id": "W005",
+  "rank": 5,
+  "title": "Scope creep",
+  "category": "multiverse",
+  "headline": "38% of longer sessions grew",
+  "kind": "semantic",
+  "confidence": 0.7,
+  "narrative": "Demo narrative for “Scope creep”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 3,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_5",
+    "method": "Fictional method description.",
+    "kind": "semantic",
+    "n": 1185,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"38% of longer sessions grew\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ },
+ {
+  "id": "W006",
+  "rank": 6,
+  "title": "Shrinking prompts",
+  "category": "evolution",
+  "headline": "142 → 54 median characters",
+  "kind": "measured",
+  "confidence": 0.66,
+  "narrative": "Demo narrative for “Shrinking prompts”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 5,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_6",
+    "method": "Fictional method description.",
+    "kind": "measured",
+    "n": 1222,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"142 \\u2192 54 median characters\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ },
+ {
+  "id": "W007",
+  "rank": 7,
+  "title": "Plan first, sometimes",
+  "category": "evolution",
+  "headline": "21.5% of sessions start with a plan",
+  "kind": "semantic",
+  "confidence": 0.62,
+  "narrative": "Demo narrative for “Plan first, sometimes”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 3,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_7",
+    "method": "Fictional method description.",
+    "kind": "semantic",
+    "n": 1259,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"21.5% of sessions start with a plan\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ },
+ {
+  "id": "W008",
+  "rank": 8,
+  "title": "The archetype",
+  "category": "finale",
+  "headline": "The Weekend Refactorer",
+  "kind": "editorial",
+  "confidence": 0.58,
+  "narrative": "Demo narrative for “The archetype”. In a real run this explains the finding in one or two sentences.",
+  "visualization": "see slide",
+  "scores": {
+   "novelty": 4,
+   "reliability": 3,
+   "humor": 3,
+   "visual": 4
+  },
+  "findings": [
+   {
+    "id": "demo_finding_8",
+    "method": "Fictional method description.",
+    "kind": "editorial",
+    "n": 1296,
+    "limitations": "Demo data only.",
+    "value": "{\"value\": \"The Weekend Refactorer\"}"
+   }
+  ],
+  "data": "{\"note\": \"supporting data would appear here\"}"
+ }
+]

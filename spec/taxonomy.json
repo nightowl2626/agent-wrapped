@@ -1,0 +1,77 @@
+{
+  "primary_categories": [
+    "feature_development",
+    "debugging",
+    "architecture_planning",
+    "research_experimentation",
+    "infrastructure_deployment",
+    "refactoring_optimization",
+    "testing_quality_assurance",
+    "product_business_strategy",
+    "design_ui_ux",
+    "content_documentation",
+    "learning_explanation",
+    "data_analysis",
+    "administration_productivity",
+    "other"
+  ],
+  "message_intents": [
+    "implement",
+    "fix",
+    "explain",
+    "investigate",
+    "plan",
+    "evaluate",
+    "compare",
+    "optimize",
+    "refactor",
+    "test",
+    "deploy",
+    "review",
+    "design",
+    "write",
+    "brainstorm",
+    "correct",
+    "approve",
+    "reject",
+    "clarify",
+    "other"
+  ],
+  "tool_categories": [
+    "file_read",
+    "file_write",
+    "file_edit",
+    "shell_execution",
+    "search",
+    "web_access",
+    "git",
+    "testing",
+    "deployment",
+    "database",
+    "external_api",
+    "subagent",
+    "other"
+  ],
+  "outcomes": [
+    "completed",
+    "partially_completed",
+    "exploratory",
+    "blocked",
+    "abandoned",
+    "unknown"
+  ],
+  "complexity": {
+    "1": "trivial question or edit",
+    "2": "small isolated task",
+    "3": "multi-step implementation",
+    "4": "complex engineering or research task",
+    "5": "substantial architecture or cross-system investigation"
+  },
+  "message_roles": [
+    "user",
+    "assistant",
+    "subagent",
+    "automated"
+  ],
+  "unclassified": "null, tracked in checkpoint"
+}

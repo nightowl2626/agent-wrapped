@@ -1,0 +1,9 @@
+{
+  "year": 2026,
+  "timezone": "auto",
+  "workspace": "workspace",
+  "platforms": ["claude_code", "codex"],
+  "include_wsl": true,
+  "exclude_session_ids": [],
+  "image_budget_usd": 5.0
+}

@@ -1,0 +1,239 @@
+{
+ "quotes": [
+  {
+   "id": "D001",
+   "text": "ok the button works now, ship it",
+   "when": "2026-03-04 22:15",
+   "platform": "claude_code",
+   "environment": "demo",
+   "project": "todo-app",
+   "tag": "funny",
+   "why": "Fictional sample quote.",
+   "tone": "funny",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D002",
+   "text": "why is the sidebar purple. I never asked for purple",
+   "when": "2026-04-11 00:42",
+   "platform": "codex",
+   "environment": "demo",
+   "project": "pixel-garden",
+   "tag": "frustrated",
+   "why": "Fictional sample quote.",
+   "tone": "frustrated",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D003",
+   "text": "please run the tests before telling me it works",
+   "when": "2026-05-20 14:03",
+   "platform": "claude_code",
+   "environment": "demo",
+   "project": "recipe-box",
+   "tag": "dramatic",
+   "why": "Fictional sample quote.",
+   "tone": "dramatic",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D004",
+   "text": "codex got stuck on the date parser, can you take a look?",
+   "when": "2026-06-02 16:30",
+   "platform": "claude_code",
+   "environment": "demo",
+   "project": "weather-cli",
+   "tag": "funny",
+   "why": "Fictional sample quote.",
+   "tone": "funny",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D005",
+   "text": "make it rhyme. no, better than that",
+   "when": "2026-06-18 01:12",
+   "platform": "codex",
+   "environment": "demo",
+   "project": "haiku-bot",
+   "tag": "funny",
+   "why": "Fictional sample quote.",
+   "tone": "funny",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D006",
+   "text": "IT WAS WORKING FIVE MINUTES AGO",
+   "when": "2026-07-07 01:58",
+   "platform": "codex",
+   "environment": "demo",
+   "project": "budget-buddy",
+   "tag": "dramatic",
+   "why": "Fictional sample quote.",
+   "tone": "dramatic",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D007",
+   "text": "the plants are watering themselves now?? amazing",
+   "when": "2026-08-09 11:20",
+   "platform": "claude_code",
+   "environment": "demo",
+   "project": "plant-tracker",
+   "tag": "ambitious",
+   "why": "Fictional sample quote.",
+   "tone": "ambitious",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D008",
+   "text": "just do the whole thing, I trust you",
+   "when": "2026-09-28 20:45",
+   "platform": "claude_code",
+   "environment": "demo",
+   "project": "retro-blog",
+   "tag": "ambitious",
+   "why": "Fictional sample quote.",
+   "tone": "ambitious",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D009",
+   "text": "is it stuck?",
+   "when": "2026-10-03 23:59",
+   "platform": "codex",
+   "environment": "demo",
+   "project": "dice-roller",
+   "tag": "funny",
+   "why": "Fictional sample quote.",
+   "tone": "funny",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D010",
+   "text": "tiny tweak: move everything",
+   "when": "2026-11-14 10:05",
+   "platform": "codex",
+   "environment": "demo",
+   "project": "markdown-notes",
+   "tag": "funny",
+   "why": "Fictional sample quote.",
+   "tone": "funny",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D011",
+   "text": "fine. FINE. use tabs",
+   "when": "2026-12-01 02:30",
+   "platform": "claude_code",
+   "environment": "demo",
+   "project": "chess-clock",
+   "tag": "frustrated",
+   "why": "Fictional sample quote.",
+   "tone": "frustrated",
+   "context": null,
+   "private": true
+  },
+  {
+   "id": "D012",
+   "text": "this time for real: last change",
+   "when": "2026-12-12 21:10",
+   "platform": "claude_code",
+   "environment": "demo",
+   "project": "todo-app",
+   "tag": "funny",
+   "why": "Fictional sample quote.",
+   "tone": "funny",
+   "context": null,
+   "private": true
+  }
+ ],
+ "stories": [
+  {
+   "id": "DS1",
+   "title": "Done, then the tests",
+   "kind": "emotional_reversal",
+   "project": "recipe-box",
+   "platforms": [
+    "claude_code"
+   ],
+   "time_span": "2026-05-20 13:40 - 14:20",
+   "summary": "A fix was announced before it was verified; asking for tests caught two failures.",
+   "beats": [
+    {
+     "time": "2026-05-20 13:40",
+     "event": "Asked for a fix to the recipe scaler."
+    },
+    {
+     "time": "2026-05-20 13:52",
+     "event": "The agent reported it done."
+    },
+    {
+     "time": "2026-05-20 14:03",
+     "event": "Asked for the tests to be run first."
+    },
+    {
+     "time": "2026-05-20 14:20",
+     "event": "Two failures found and fixed."
+    }
+   ],
+   "quotes": [
+    {
+     "text": "please run the tests before telling me it works",
+     "why": "Turning point.",
+     "quote_id": "D003"
+    }
+   ],
+   "outcome": "Tests passed after a second round of fixes.",
+   "interest": 4,
+   "humor": 3,
+   "private": true
+  },
+  {
+   "id": "DS2",
+   "title": "The rounding error",
+   "kind": "agent_switch",
+   "project": "budget-buddy",
+   "platforms": [
+    "codex",
+    "claude_code"
+   ],
+   "time_span": "2026-07-06 - 2026-07-08",
+   "summary": "Three days, one rounding bug, two agents and a lot of capital letters.",
+   "beats": [
+    {
+     "time": "2026-07-06 22:00",
+     "event": "Totals were off by one cent."
+    },
+    {
+     "time": "2026-07-07 01:58",
+     "event": "Capital letters."
+    },
+    {
+     "time": "2026-07-08 10:30",
+     "event": "Switched agents; fixed with integer cents."
+    }
+   ],
+   "quotes": [
+    {
+     "text": "IT WAS WORKING FIVE MINUTES AGO",
+     "why": "Peak drama.",
+     "quote_id": "D006"
+    }
+   ],
+   "outcome": "Fixed by storing money as integer cents.",
+   "interest": 4,
+   "humor": 4,
+   "private": true
+  }
+ ]
+}

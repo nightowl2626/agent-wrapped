@@ -1,0 +1,343 @@
+{
+ "tables": {
+  "sessions": {
+   "columns": [
+    "session_id",
+    "platform",
+    "started_at",
+    "ended_at",
+    "duration_minutes",
+    "active_minutes_estimated",
+    "project_name",
+    "project_path",
+    "session_title",
+    "summary",
+    "primary_category",
+    "secondary_categories",
+    "topics",
+    "technologies",
+    "user_message_count",
+    "assistant_message_count",
+    "tool_call_count",
+    "input_tokens",
+    "output_tokens",
+    "model",
+    "outcome",
+    "outcome_evidence",
+    "complexity",
+    "classification_confidence",
+    "history_complete",
+    "source_file"
+   ],
+   "primary_key": [
+    "session_id"
+   ],
+   "array_columns": [
+    "secondary_categories",
+    "topics",
+    "technologies"
+   ]
+  },
+  "messages": {
+   "columns": [
+    "message_id",
+    "session_id",
+    "timestamp",
+    "role",
+    "content",
+    "word_count",
+    "character_count",
+    "language",
+    "intent",
+    "topics",
+    "is_followup",
+    "is_correction",
+    "is_rejected_output",
+    "is_positive_feedback",
+    "is_new_idea",
+    "is_error_report",
+    "is_scope_change",
+    "model",
+    "source_file"
+   ],
+   "primary_key": [
+    "message_id"
+   ],
+   "array_columns": [
+    "topics"
+   ]
+  },
+  "tool_calls": {
+   "columns": [
+    "tool_call_id",
+    "session_id",
+    "message_id",
+    "timestamp",
+    "tool_name",
+    "tool_category",
+    "arguments_redacted",
+    "status",
+    "duration_ms",
+    "file_paths",
+    "error_type"
+   ],
+   "primary_key": [
+    "tool_call_id"
+   ],
+   "array_columns": [
+    "file_paths"
+   ]
+  },
+  "projects": {
+   "columns": [
+    "project_id",
+    "platform",
+    "canonical_name",
+    "description",
+    "first_seen",
+    "last_seen"
+   ],
+   "primary_key": [
+    "project_id"
+   ],
+   "array_columns": []
+  },
+  "project_aliases": {
+   "columns": [
+    "project_id",
+    "alias",
+    "alias_type",
+    "evidence",
+    "confidence"
+   ],
+   "primary_key": [
+    "project_id",
+    "alias",
+    "alias_type"
+   ],
+   "array_columns": []
+  },
+  "technologies": {
+   "columns": [
+    "technology_id",
+    "name",
+    "technology_type"
+   ],
+   "primary_key": [
+    "technology_id"
+   ],
+   "array_columns": []
+  },
+  "session_technologies": {
+   "columns": [
+    "session_id",
+    "technology_id",
+    "evidence"
+   ],
+   "primary_key": [
+    "session_id",
+    "technology_id"
+   ],
+   "array_columns": []
+  },
+  "session_topics": {
+   "columns": [
+    "session_id",
+    "topic"
+   ],
+   "primary_key": [
+    "session_id",
+    "topic"
+   ],
+   "array_columns": []
+  },
+  "session_models": {
+   "columns": [
+    "session_id",
+    "model",
+    "first_seen",
+    "last_seen"
+   ],
+   "primary_key": [
+    "session_id",
+    "model"
+   ],
+   "array_columns": []
+  },
+  "usage_events": {
+   "columns": [
+    "usage_event_id",
+    "session_id",
+    "timestamp",
+    "model",
+    "input_tokens",
+    "output_tokens",
+    "cached_input_tokens",
+    "cache_write_tokens",
+    "measurement_type",
+    "source_file"
+   ],
+   "primary_key": [
+    "usage_event_id"
+   ],
+   "array_columns": []
+  },
+  "source_manifest": {
+   "columns": [
+    "source_file",
+    "source_type",
+    "file_hash",
+    "parser_version",
+    "ingestion_status",
+    "record_count",
+    "earliest_timestamp",
+    "latest_timestamp",
+    "error_count",
+    "notes"
+   ],
+   "primary_key": [
+    "source_file"
+   ],
+   "array_columns": []
+  }
+ },
+ "encoding": "UTF-8",
+ "timestamps": "ISO 8601 UTC; originals in provenance.jsonl",
+ "null": "blank CSV / SQL NULL",
+ "booleans": "1/0; blank if unknown",
+ "array_values": "JSON strings",
+ "timezone": "<configured IANA timezone, see wrapped.config.json>",
+ "provenance_table": {
+  "record_provenance": {
+   "columns": [
+    "entity_type",
+    "entity_id",
+    "session_id",
+    "platform",
+    "environment",
+    "wsl_distribution",
+    "source_root",
+    "native_session_id",
+    "native_message_id",
+    "source_file"
+   ],
+   "primary_key": [
+    "entity_type",
+    "entity_id"
+   ],
+   "environment_values": [
+    "windows",
+    "wsl",
+    "macos",
+    "linux",
+    "unknown"
+   ]
+  }
+ },
+ "extension_tables": {
+  "claude_code_daily_model_tokens": [
+   "date_local",
+   "model",
+   "tokens_unspecified",
+   "source"
+  ],
+  "claude_code_daily_stats": [
+   "date_local",
+   "message_count",
+   "session_count",
+   "tool_call_count",
+   "source"
+  ],
+  "claude_code_message_detail": [
+   "message_id",
+   "message_kind",
+   "prompt_origin",
+   "source_type",
+   "is_subagent",
+   "agent_id",
+   "text_truncated",
+   "image_count",
+   "pasted_content_status",
+   "api_message_id"
+  ],
+  "claude_code_missing_pastes": [
+   "message_id",
+   "placeholder",
+   "paste_ref",
+   "reason"
+  ],
+  "claude_code_nonvisible_records": [
+   "message_id",
+   "session_id",
+   "timestamp",
+   "message_kind",
+   "is_subagent",
+   "source_file"
+  ],
+  "claude_code_projects_by_environment": [
+   "project_key",
+   "environments"
+  ],
+  "claude_code_session_detail": [
+   "session_id",
+   "record_completeness",
+   "interface",
+   "parent_session_id",
+   "git_branch",
+   "input_tokens_uncached",
+   "cache_read_tokens",
+   "cache_write_tokens",
+   "reasoning_tokens",
+   "subagent_count",
+   "compaction_count",
+   "human_prompt_count_internal",
+   "cwd_kind",
+   "project_key",
+   "project_resolution"
+  ],
+  "claude_code_session_links": [
+   "session_id",
+   "related_session_id",
+   "link_type",
+   "shared_record_count"
+  ],
+  "claude_code_subagents": [
+   "agent_id",
+   "session_id",
+   "parent_tool_call_id",
+   "agent_type",
+   "description",
+   "model",
+   "spawn_depth",
+   "started_at",
+   "ended_at",
+   "message_count",
+   "tool_call_count"
+  ],
+  "claude_code_tool_detail": [
+   "tool_call_id",
+   "is_subagent",
+   "agent_id",
+   "mcp_server",
+   "result_char_count",
+   "exit_code",
+   "invoking_api_message"
+  ],
+  "claude_code_usage_detail": [
+   "usage_event_id",
+   "input_tokens_uncached",
+   "reasoning_tokens",
+   "is_subagent",
+   "agent_id"
+  ],
+  "cross_environment_duplicates": [
+   "entity_type",
+   "kept_id",
+   "kept_environment",
+   "dropped_id",
+   "dropped_environment",
+   "match_basis",
+   "action"
+  ]
+ }
+}
